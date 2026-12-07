@@ -1,0 +1,24 @@
+audience,respondent,score,count
+general public,human,1,2
+general public,human,3,6
+general public,human,4,5
+general public,human,5,19
+general public,human,6,9
+general public,human,7,32
+general public,human,8,28
+general public,human,9,77
+general public,twin,1,2
+general public,twin,5,63
+general public,twin,7,7
+general public,twin,9,106
+women directly,human,1,7
+women directly,human,2,3
+women directly,human,3,14
+women directly,human,4,8
+women directly,human,5,21
+women directly,human,6,28
+women directly,human,7,40
+women directly,human,8,20
+women directly,human,9,38
+women directly,twin,1,175
+women directly,twin,2,4

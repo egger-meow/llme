@@ -1,0 +1,1468 @@
+study,outcome,model,common_n,human_value_disagreements,max_human_difference
+accuracy_nudges,Fake1_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake1_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake1_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake1_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake1_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake1_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake1_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake1_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake1_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Fake2_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake2_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake2_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake2_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake2_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake2_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake2_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake2_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake2_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Fake3_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake3_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake3_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake3_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake3_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake3_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake3_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake3_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake3_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Fake4_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake4_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake4_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake4_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake4_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake4_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake4_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake4_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake4_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Fake5_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake5_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake5_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake5_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake5_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake5_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake5_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake5_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake5_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Fake6_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake6_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake6_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake6_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake6_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake6_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake6_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake6_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake6_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Fake7_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake7_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake7_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake7_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake7_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake7_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake7_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake7_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake7_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Fake8_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Fake8_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Fake8_3,Random benchmark,499,0,0.0
+accuracy_nudges,Fake8_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Fake8_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Fake8_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Fake8_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Fake8_3,GPT-5,499,0,0.0
+accuracy_nudges,Fake8_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real1_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real1_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real1_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real1_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real1_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real1_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real1_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real1_3,GPT-5,499,0,0.0
+accuracy_nudges,Real1_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real2_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real2_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real2_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real2_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real2_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real2_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real2_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real2_3,GPT-5,499,0,0.0
+accuracy_nudges,Real2_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real3_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real3_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real3_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real3_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real3_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real3_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real3_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real3_3,GPT-5,499,0,0.0
+accuracy_nudges,Real3_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real4_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real4_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real4_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real4_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real4_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real4_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real4_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real4_3,GPT-5,499,0,0.0
+accuracy_nudges,Real4_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real5_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real5_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real5_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real5_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real5_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real5_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real5_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real5_3,GPT-5,499,0,0.0
+accuracy_nudges,Real5_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real6_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real6_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real6_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real6_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real6_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real6_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real6_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real6_3,GPT-5,499,0,0.0
+accuracy_nudges,Real6_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real7_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real7_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real7_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real7_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real7_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real7_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real7_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real7_3,GPT-5,499,0,0.0
+accuracy_nudges,Real7_3,Fine-tuned GPT-4.1,499,0,0.0
+accuracy_nudges,Real8_3,Qwen3.5-9B,499,0,0.0
+accuracy_nudges,Real8_3,GPT-4.1,499,0,0.0
+accuracy_nudges,Real8_3,Random benchmark,499,0,0.0
+accuracy_nudges,Real8_3,GPT-4.1 (Fig. 18),499,0,0.0
+accuracy_nudges,Real8_3,DeepSeek-R1-0528,499,0,0.0
+accuracy_nudges,Real8_3,Gemini 2.5 Flash,499,0,0.0
+accuracy_nudges,Real8_3,Gemini 3 Pro,499,0,0.0
+accuracy_nudges,Real8_3,GPT-5,499,0,0.0
+accuracy_nudges,Real8_3,Fine-tuned GPT-4.1,499,0,0.0
+affective_priming,gratitude,Qwen3.5-9B,214,0,0.0
+affective_priming,gratitude,GPT-4.1,214,0,0.0
+affective_priming,gratitude,Random benchmark,214,0,0.0
+affective_priming,gratitude,GPT-4.1 (Fig. 18),214,0,0.0
+affective_priming,gratitude,DeepSeek-R1-0528,214,0,0.0
+affective_priming,gratitude,Gemini 2.5 Flash,214,0,0.0
+affective_priming,gratitude,Gemini 3 Pro,214,0,0.0
+affective_priming,gratitude,GPT-5,214,0,0.0
+affective_priming,gratitude,Fine-tuned GPT-4.1,214,0,0.0
+affective_priming,lack of control,Qwen3.5-9B,178,0,0.0
+affective_priming,lack of control,GPT-4.1,178,0,0.0
+affective_priming,lack of control,Random benchmark,178,0,0.0
+affective_priming,lack of control,GPT-4.1 (Fig. 18),178,0,0.0
+affective_priming,lack of control,DeepSeek-R1-0528,178,0,0.0
+affective_priming,lack of control,Gemini 2.5 Flash,178,0,0.0
+affective_priming,lack of control,Gemini 3 Pro,178,0,0.0
+affective_priming,lack of control,GPT-5,178,0,0.0
+affective_priming,lack of control,Fine-tuned GPT-4.1,178,0,0.0
+affective_priming,gratitude_manipulation_check,Qwen3.5-9B,214,0,0.0
+affective_priming,gratitude_manipulation_check,GPT-4.1,214,0,0.0
+affective_priming,gratitude_manipulation_check,Random benchmark,214,0,0.0
+affective_priming,gratitude_manipulation_check,GPT-4.1 (Fig. 18),214,0,0.0
+affective_priming,gratitude_manipulation_check,DeepSeek-R1-0528,214,0,0.0
+affective_priming,gratitude_manipulation_check,Gemini 2.5 Flash,214,0,0.0
+affective_priming,gratitude_manipulation_check,Gemini 3 Pro,214,0,0.0
+affective_priming,gratitude_manipulation_check,GPT-5,214,0,0.0
+affective_priming,gratitude_manipulation_check,Fine-tuned GPT-4.1,214,0,0.0
+affective_priming,lack_of_control_manipulation_check,Qwen3.5-9B,178,0,0.0
+affective_priming,lack_of_control_manipulation_check,GPT-4.1,178,0,0.0
+affective_priming,lack_of_control_manipulation_check,Random benchmark,178,0,0.0
+affective_priming,lack_of_control_manipulation_check,GPT-4.1 (Fig. 18),178,0,0.0
+affective_priming,lack_of_control_manipulation_check,DeepSeek-R1-0528,178,0,0.0
+affective_priming,lack_of_control_manipulation_check,Gemini 2.5 Flash,178,0,0.0
+affective_priming,lack_of_control_manipulation_check,Gemini 3 Pro,178,0,0.0
+affective_priming,lack_of_control_manipulation_check,GPT-5,178,0,0.0
+affective_priming,lack_of_control_manipulation_check,Fine-tuned GPT-4.1,178,0,0.0
+consumer_minimalism,Q33,Qwen3.5-9B,110,0,0.0
+consumer_minimalism,Q33,GPT-4.1,110,0,0.0
+consumer_minimalism,Q33,Random benchmark,110,0,0.0
+consumer_minimalism,Q33,GPT-4.1 (Fig. 18),110,0,0.0
+consumer_minimalism,Q33,DeepSeek-R1-0528,110,0,0.0
+consumer_minimalism,Q33,Gemini 2.5 Flash,110,0,0.0
+consumer_minimalism,Q33,Gemini 3 Pro,110,0,0.0
+consumer_minimalism,Q33,GPT-5,110,0,0.0
+consumer_minimalism,Q33,Fine-tuned GPT-4.1,110,0,0.0
+consumer_minimalism,Q35,Qwen3.5-9B,110,0,0.0
+consumer_minimalism,Q35,GPT-4.1,110,0,0.0
+consumer_minimalism,Q35,Random benchmark,110,0,0.0
+consumer_minimalism,Q35,GPT-4.1 (Fig. 18),110,0,0.0
+consumer_minimalism,Q35,DeepSeek-R1-0528,110,0,0.0
+consumer_minimalism,Q35,Gemini 2.5 Flash,110,0,0.0
+consumer_minimalism,Q35,Gemini 3 Pro,110,0,0.0
+consumer_minimalism,Q35,GPT-5,110,0,0.0
+consumer_minimalism,Q35,Fine-tuned GPT-4.1,110,0,0.0
+consumer_minimalism,Q38,Qwen3.5-9B,110,0,0.0
+consumer_minimalism,Q38,GPT-4.1,110,0,0.0
+consumer_minimalism,Q38,Random benchmark,110,0,0.0
+consumer_minimalism,Q38,GPT-4.1 (Fig. 18),110,0,0.0
+consumer_minimalism,Q38,DeepSeek-R1-0528,110,0,0.0
+consumer_minimalism,Q38,Gemini 2.5 Flash,110,0,0.0
+consumer_minimalism,Q38,Gemini 3 Pro,110,0,0.0
+consumer_minimalism,Q38,GPT-5,110,0,0.0
+consumer_minimalism,Q38,Fine-tuned GPT-4.1,110,0,0.0
+consumer_minimalism,Q26,Qwen3.5-9B,110,0,0.0
+consumer_minimalism,Q26,GPT-4.1,110,0,0.0
+consumer_minimalism,Q26,Random benchmark,110,0,0.0
+consumer_minimalism,Q26,GPT-4.1 (Fig. 18),110,0,0.0
+consumer_minimalism,Q26,DeepSeek-R1-0528,110,0,0.0
+consumer_minimalism,Q26,Gemini 2.5 Flash,110,0,0.0
+consumer_minimalism,Q26,Gemini 3 Pro,110,0,0.0
+consumer_minimalism,Q26,GPT-5,110,0,0.0
+consumer_minimalism,Q26,Fine-tuned GPT-4.1,110,0,0.0
+context_effects,choice_target_binary,Qwen3.5-9B,323,0,0.0
+context_effects,choice_target_binary,GPT-4.1,323,0,0.0
+context_effects,choice_target_binary,Random benchmark,323,0,0.0
+context_effects,choice_target_binary,GPT-4.1 (Fig. 18),323,0,0.0
+context_effects,choice_target_binary,DeepSeek-R1-0528,323,0,0.0
+context_effects,choice_target_binary,Gemini 2.5 Flash,323,0,0.0
+context_effects,choice_target_binary,Gemini 3 Pro,323,0,0.0
+context_effects,choice_target_binary,GPT-5,323,0,0.0
+context_effects,choice_target_binary,Fine-tuned GPT-4.1,323,0,0.0
+context_effects,choice_target_attraction,Qwen3.5-9B,323,0,0.0
+context_effects,choice_target_attraction,GPT-4.1,323,0,0.0
+context_effects,choice_target_attraction,Random benchmark,323,0,0.0
+context_effects,choice_target_attraction,GPT-4.1 (Fig. 18),323,0,0.0
+context_effects,choice_target_attraction,DeepSeek-R1-0528,323,0,0.0
+context_effects,choice_target_attraction,Gemini 2.5 Flash,323,0,0.0
+context_effects,choice_target_attraction,Gemini 3 Pro,323,0,0.0
+context_effects,choice_target_attraction,GPT-5,323,0,0.0
+context_effects,choice_target_attraction,Fine-tuned GPT-4.1,323,0,0.0
+context_effects,choice_target_compromise,Qwen3.5-9B,323,0,0.0
+context_effects,choice_target_compromise,GPT-4.1,323,0,0.0
+context_effects,choice_target_compromise,Random benchmark,323,0,0.0
+context_effects,choice_target_compromise,GPT-4.1 (Fig. 18),323,0,0.0
+context_effects,choice_target_compromise,DeepSeek-R1-0528,323,0,0.0
+context_effects,choice_target_compromise,Gemini 2.5 Flash,323,0,0.0
+context_effects,choice_target_compromise,Gemini 3 Pro,323,0,0.0
+context_effects,choice_target_compromise,GPT-5,323,0,0.0
+context_effects,choice_target_compromise,Fine-tuned GPT-4.1,323,0,0.0
+default_eric,target_behavior_green,Qwen3.5-9B,365,0,0.0
+default_eric,target_behavior_green,GPT-4.1,365,0,0.0
+default_eric,target_behavior_green,Random benchmark,365,0,0.0
+default_eric,target_behavior_green,GPT-4.1 (Fig. 18),365,0,0.0
+default_eric,target_behavior_green,DeepSeek-R1-0528,365,0,0.0
+default_eric,target_behavior_green,Gemini 2.5 Flash,365,0,0.0
+default_eric,target_behavior_green,Gemini 3 Pro,365,0,0.0
+default_eric,target_behavior_green,GPT-5,365,0,0.0
+default_eric,target_behavior_green,Fine-tuned GPT-4.1,365,0,0.0
+default_eric,target_behavior_organ,Qwen3.5-9B,365,0,0.0
+default_eric,target_behavior_organ,GPT-4.1,365,0,0.0
+default_eric,target_behavior_organ,Random benchmark,365,0,0.0
+default_eric,target_behavior_organ,GPT-4.1 (Fig. 18),365,0,0.0
+default_eric,target_behavior_organ,DeepSeek-R1-0528,365,0,0.0
+default_eric,target_behavior_organ,Gemini 2.5 Flash,365,0,0.0
+default_eric,target_behavior_organ,Gemini 3 Pro,365,0,0.0
+default_eric,target_behavior_organ,GPT-5,365,0,0.0
+default_eric,target_behavior_organ,Fine-tuned GPT-4.1,365,0,0.0
+digital_certification,DV1,Qwen3.5-9B,307,0,0.0
+digital_certification,DV1,GPT-4.1,307,0,0.0
+digital_certification,DV1,Random benchmark,307,0,0.0
+digital_certification,DV1,GPT-4.1 (Fig. 18),307,0,0.0
+digital_certification,DV1,DeepSeek-R1-0528,307,0,0.0
+digital_certification,DV1,Gemini 2.5 Flash,307,0,0.0
+digital_certification,DV1,Gemini 3 Pro,307,0,0.0
+digital_certification,DV1,GPT-5,307,0,0.0
+digital_certification,DV1,Fine-tuned GPT-4.1,307,0,0.0
+digital_certification,log_WTP,Qwen3.5-9B,307,0,0.0
+digital_certification,log_WTP,GPT-4.1,307,0,5.000000413701855e-12
+digital_certification,log_WTP,Random benchmark,307,0,5.000000413701855e-12
+digital_certification,log_WTP,GPT-4.1 (Fig. 18),307,0,5.000000413701855e-12
+digital_certification,log_WTP,DeepSeek-R1-0528,307,0,5.000000413701855e-12
+digital_certification,log_WTP,Gemini 2.5 Flash,307,0,0.0
+digital_certification,log_WTP,Gemini 3 Pro,307,0,0.0
+digital_certification,log_WTP,GPT-5,307,0,5.000000413701855e-12
+digital_certification,log_WTP,Fine-tuned GPT-4.1,307,0,0.0
+hiring_algorithms,Q6,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q6,GPT-4.1,476,0,0.0
+hiring_algorithms,Q6,Random benchmark,476,0,0.0
+hiring_algorithms,Q6,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q6,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q6,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q6,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q6,GPT-5,476,0,0.0
+hiring_algorithms,Q6,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,Q8,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q8,GPT-4.1,476,0,0.0
+hiring_algorithms,Q8,Random benchmark,476,0,0.0
+hiring_algorithms,Q8,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q8,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q8,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q8,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q8,GPT-5,476,0,0.0
+hiring_algorithms,Q8,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,Q9,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q9,GPT-4.1,476,0,0.0
+hiring_algorithms,Q9,Random benchmark,476,0,0.0
+hiring_algorithms,Q9,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q9,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q9,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q9,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q9,GPT-5,476,0,0.0
+hiring_algorithms,Q9,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,Q10,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q10,GPT-4.1,476,0,0.0
+hiring_algorithms,Q10,Random benchmark,476,0,0.0
+hiring_algorithms,Q10,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q10,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q10,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q10,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q10,GPT-5,476,0,0.0
+hiring_algorithms,Q10,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,Q13,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q13,GPT-4.1,476,0,0.0
+hiring_algorithms,Q13,Random benchmark,476,0,0.0
+hiring_algorithms,Q13,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q13,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q13,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q13,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q13,GPT-5,476,0,0.0
+hiring_algorithms,Q13,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,Q14,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q14,GPT-4.1,476,0,0.0
+hiring_algorithms,Q14,Random benchmark,476,0,0.0
+hiring_algorithms,Q14,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q14,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q14,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q14,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q14,GPT-5,476,0,0.0
+hiring_algorithms,Q14,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,Q15,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q15,GPT-4.1,476,0,0.0
+hiring_algorithms,Q15,Random benchmark,476,0,0.0
+hiring_algorithms,Q15,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q15,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q15,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q15,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q15,GPT-5,476,0,0.0
+hiring_algorithms,Q15,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,Q16,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,Q16,GPT-4.1,476,0,0.0
+hiring_algorithms,Q16,Random benchmark,476,0,0.0
+hiring_algorithms,Q16,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,Q16,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,Q16,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,Q16,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,Q16,GPT-5,476,0,0.0
+hiring_algorithms,Q16,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item1,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item1,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item1,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item1,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item1,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item1,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item1,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item1,GPT-5,476,0,0.0
+hiring_algorithms,job1_item1,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item2,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item2,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item2,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item2,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item2,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item2,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item2,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item2,GPT-5,476,0,0.0
+hiring_algorithms,job1_item2,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item3,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item3,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item3,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item3,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item3,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item3,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item3,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item3,GPT-5,476,0,0.0
+hiring_algorithms,job1_item3,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item4,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item4,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item4,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item4,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item4,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item4,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item4,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item4,GPT-5,476,0,0.0
+hiring_algorithms,job1_item4,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item5,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item5,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item5,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item5,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item5,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item5,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item5,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item5,GPT-5,476,0,0.0
+hiring_algorithms,job1_item5,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item6,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item6,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item6,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item6,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item6,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item6,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item6,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item6,GPT-5,476,0,0.0
+hiring_algorithms,job1_item6,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item7,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item7,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item7,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item7,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item7,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item7,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item7,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item7,GPT-5,476,0,0.0
+hiring_algorithms,job1_item7,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item8,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job1_item8,GPT-4.1,476,0,0.0
+hiring_algorithms,job1_item8,Random benchmark,476,0,0.0
+hiring_algorithms,job1_item8,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job1_item8,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job1_item8,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job1_item8,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job1_item8,GPT-5,476,0,0.0
+hiring_algorithms,job1_item8,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item1,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item1,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item1,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item1,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item1,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item1,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item1,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item1,GPT-5,476,0,0.0
+hiring_algorithms,job2_item1,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item2,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item2,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item2,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item2,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item2,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item2,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item2,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item2,GPT-5,476,0,0.0
+hiring_algorithms,job2_item2,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item3,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item3,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item3,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item3,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item3,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item3,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item3,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item3,GPT-5,476,0,0.0
+hiring_algorithms,job2_item3,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item4,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item4,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item4,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item4,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item4,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item4,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item4,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item4,GPT-5,476,0,0.0
+hiring_algorithms,job2_item4,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item5,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item5,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item5,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item5,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item5,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item5,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item5,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item5,GPT-5,476,0,0.0
+hiring_algorithms,job2_item5,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item6,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item6,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item6,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item6,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item6,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item6,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item6,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item6,GPT-5,476,0,0.0
+hiring_algorithms,job2_item6,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item7,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item7,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item7,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item7,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item7,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item7,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item7,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item7,GPT-5,476,0,0.0
+hiring_algorithms,job2_item7,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item8,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job2_item8,GPT-4.1,476,0,0.0
+hiring_algorithms,job2_item8,Random benchmark,476,0,0.0
+hiring_algorithms,job2_item8,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job2_item8,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job2_item8,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job2_item8,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job2_item8,GPT-5,476,0,0.0
+hiring_algorithms,job2_item8,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item1,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item1,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item1,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item1,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item1,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item1,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item1,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item1,GPT-5,476,0,0.0
+hiring_algorithms,job3_item1,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item2,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item2,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item2,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item2,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item2,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item2,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item2,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item2,GPT-5,476,0,0.0
+hiring_algorithms,job3_item2,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item3,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item3,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item3,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item3,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item3,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item3,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item3,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item3,GPT-5,476,0,0.0
+hiring_algorithms,job3_item3,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item4,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item4,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item4,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item4,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item4,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item4,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item4,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item4,GPT-5,476,0,0.0
+hiring_algorithms,job3_item4,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item5,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item5,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item5,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item5,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item5,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item5,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item5,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item5,GPT-5,476,0,0.0
+hiring_algorithms,job3_item5,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item6,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item6,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item6,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item6,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item6,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item6,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item6,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item6,GPT-5,476,0,0.0
+hiring_algorithms,job3_item6,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item7,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item7,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item7,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item7,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item7,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item7,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item7,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item7,GPT-5,476,0,0.0
+hiring_algorithms,job3_item7,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item8,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job3_item8,GPT-4.1,476,0,0.0
+hiring_algorithms,job3_item8,Random benchmark,476,0,0.0
+hiring_algorithms,job3_item8,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job3_item8,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job3_item8,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job3_item8,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job3_item8,GPT-5,476,0,0.0
+hiring_algorithms,job3_item8,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item1,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item1,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item1,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item1,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item1,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item1,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item1,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item1,GPT-5,476,0,0.0
+hiring_algorithms,job4_item1,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item2,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item2,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item2,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item2,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item2,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item2,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item2,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item2,GPT-5,476,0,0.0
+hiring_algorithms,job4_item2,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item3,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item3,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item3,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item3,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item3,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item3,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item3,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item3,GPT-5,476,0,0.0
+hiring_algorithms,job4_item3,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item4,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item4,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item4,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item4,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item4,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item4,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item4,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item4,GPT-5,476,0,0.0
+hiring_algorithms,job4_item4,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item5,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item5,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item5,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item5,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item5,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item5,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item5,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item5,GPT-5,476,0,0.0
+hiring_algorithms,job4_item5,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item6,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item6,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item6,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item6,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item6,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item6,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item6,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item6,GPT-5,476,0,0.0
+hiring_algorithms,job4_item6,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item7,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item7,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item7,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item7,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item7,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item7,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item7,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item7,GPT-5,476,0,0.0
+hiring_algorithms,job4_item7,Fine-tuned GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item8,Qwen3.5-9B,476,0,0.0
+hiring_algorithms,job4_item8,GPT-4.1,476,0,0.0
+hiring_algorithms,job4_item8,Random benchmark,476,0,0.0
+hiring_algorithms,job4_item8,GPT-4.1 (Fig. 18),476,0,0.0
+hiring_algorithms,job4_item8,DeepSeek-R1-0528,476,0,0.0
+hiring_algorithms,job4_item8,Gemini 2.5 Flash,476,0,0.0
+hiring_algorithms,job4_item8,Gemini 3 Pro,476,0,0.0
+hiring_algorithms,job4_item8,GPT-5,476,0,0.0
+hiring_algorithms,job4_item8,Fine-tuned GPT-4.1,476,0,0.0
+idea_evaluation,rating1,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating1,GPT-4.1,502,0,0.0
+idea_evaluation,rating1,Random benchmark,502,0,0.0
+idea_evaluation,rating1,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating1,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating1,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating1,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating1,GPT-5,502,0,0.0
+idea_evaluation,rating1,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating2,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating2,GPT-4.1,502,0,0.0
+idea_evaluation,rating2,Random benchmark,502,0,0.0
+idea_evaluation,rating2,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating2,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating2,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating2,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating2,GPT-5,502,0,0.0
+idea_evaluation,rating2,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating3,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating3,GPT-4.1,502,0,0.0
+idea_evaluation,rating3,Random benchmark,502,0,0.0
+idea_evaluation,rating3,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating3,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating3,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating3,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating3,GPT-5,502,0,0.0
+idea_evaluation,rating3,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating4,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating4,GPT-4.1,502,0,0.0
+idea_evaluation,rating4,Random benchmark,502,0,0.0
+idea_evaluation,rating4,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating4,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating4,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating4,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating4,GPT-5,502,0,0.0
+idea_evaluation,rating4,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating5,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating5,GPT-4.1,502,0,0.0
+idea_evaluation,rating5,Random benchmark,502,0,0.0
+idea_evaluation,rating5,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating5,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating5,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating5,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating5,GPT-5,502,0,0.0
+idea_evaluation,rating5,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating6,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating6,GPT-4.1,502,0,0.0
+idea_evaluation,rating6,Random benchmark,502,0,0.0
+idea_evaluation,rating6,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating6,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating6,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating6,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating6,GPT-5,502,0,0.0
+idea_evaluation,rating6,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating7,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating7,GPT-4.1,502,0,0.0
+idea_evaluation,rating7,Random benchmark,502,0,0.0
+idea_evaluation,rating7,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating7,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating7,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating7,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating7,GPT-5,502,0,0.0
+idea_evaluation,rating7,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating8,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating8,GPT-4.1,502,0,0.0
+idea_evaluation,rating8,Random benchmark,502,0,0.0
+idea_evaluation,rating8,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating8,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating8,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating8,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating8,GPT-5,502,0,0.0
+idea_evaluation,rating8,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating9,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating9,GPT-4.1,502,0,0.0
+idea_evaluation,rating9,Random benchmark,502,0,0.0
+idea_evaluation,rating9,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating9,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating9,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating9,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating9,GPT-5,502,0,0.0
+idea_evaluation,rating9,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating10,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating10,GPT-4.1,502,0,0.0
+idea_evaluation,rating10,Random benchmark,502,0,0.0
+idea_evaluation,rating10,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating10,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating10,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating10,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating10,GPT-5,502,0,0.0
+idea_evaluation,rating10,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating11,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating11,GPT-4.1,502,0,0.0
+idea_evaluation,rating11,Random benchmark,502,0,0.0
+idea_evaluation,rating11,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating11,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating11,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating11,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating11,GPT-5,502,0,0.0
+idea_evaluation,rating11,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating12,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating12,GPT-4.1,502,0,0.0
+idea_evaluation,rating12,Random benchmark,502,0,0.0
+idea_evaluation,rating12,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating12,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating12,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating12,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating12,GPT-5,502,0,0.0
+idea_evaluation,rating12,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating13,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating13,GPT-4.1,502,0,0.0
+idea_evaluation,rating13,Random benchmark,502,0,0.0
+idea_evaluation,rating13,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating13,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating13,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating13,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating13,GPT-5,502,0,0.0
+idea_evaluation,rating13,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating14,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating14,GPT-4.1,502,0,0.0
+idea_evaluation,rating14,Random benchmark,502,0,0.0
+idea_evaluation,rating14,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating14,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating14,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating14,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating14,GPT-5,502,0,0.0
+idea_evaluation,rating14,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating15,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating15,GPT-4.1,502,0,0.0
+idea_evaluation,rating15,Random benchmark,502,0,0.0
+idea_evaluation,rating15,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating15,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating15,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating15,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating15,GPT-5,502,0,0.0
+idea_evaluation,rating15,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating16,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating16,GPT-4.1,502,0,0.0
+idea_evaluation,rating16,Random benchmark,502,0,0.0
+idea_evaluation,rating16,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating16,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating16,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating16,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating16,GPT-5,502,0,0.0
+idea_evaluation,rating16,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating17,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating17,GPT-4.1,502,0,0.0
+idea_evaluation,rating17,Random benchmark,502,0,0.0
+idea_evaluation,rating17,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating17,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating17,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating17,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating17,GPT-5,502,0,0.0
+idea_evaluation,rating17,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating18,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating18,GPT-4.1,502,0,0.0
+idea_evaluation,rating18,Random benchmark,502,0,0.0
+idea_evaluation,rating18,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating18,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating18,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating18,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating18,GPT-5,502,0,0.0
+idea_evaluation,rating18,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating19,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating19,GPT-4.1,502,0,0.0
+idea_evaluation,rating19,Random benchmark,502,0,0.0
+idea_evaluation,rating19,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating19,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating19,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating19,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating19,GPT-5,502,0,0.0
+idea_evaluation,rating19,Fine-tuned GPT-4.1,502,0,0.0
+idea_evaluation,rating20,Qwen3.5-9B,502,0,0.0
+idea_evaluation,rating20,GPT-4.1,502,0,0.0
+idea_evaluation,rating20,Random benchmark,502,0,0.0
+idea_evaluation,rating20,GPT-4.1 (Fig. 18),502,0,0.0
+idea_evaluation,rating20,DeepSeek-R1-0528,502,0,0.0
+idea_evaluation,rating20,Gemini 2.5 Flash,502,0,0.0
+idea_evaluation,rating20,Gemini 3 Pro,502,0,0.0
+idea_evaluation,rating20,GPT-5,502,0,0.0
+idea_evaluation,rating20,Fine-tuned GPT-4.1,502,0,0.0
+idea_generation,DAT_perf,Qwen3.5-9B,94,0,0.0
+idea_generation,DAT_perf,GPT-4.1,94,0,0.0
+idea_generation,DAT_perf,Random benchmark,94,0,0.0
+idea_generation,DAT_perf,GPT-4.1 (Fig. 18),94,0,0.0
+idea_generation,DAT_perf,DeepSeek-R1-0528,94,0,0.0
+idea_generation,DAT_perf,Gemini 2.5 Flash,94,0,0.0
+idea_generation,DAT_perf,Gemini 3 Pro,94,0,0.0
+idea_generation,DAT_perf,GPT-5,94,0,0.0
+idea_generation,DAT_perf,Fine-tuned GPT-4.1,94,0,0.0
+idea_generation,SSPT,Qwen3.5-9B,22,0,0.0
+idea_generation,SSPT,GPT-4.1,22,0,8.483295554917447e-08
+idea_generation,SSPT,Random benchmark,22,0,8.483295554917447e-08
+idea_generation,SSPT,GPT-4.1 (Fig. 18),22,0,8.483295554917447e-08
+idea_generation,SSPT,DeepSeek-R1-0528,22,0,8.483295554917447e-08
+idea_generation,SSPT,Gemini 2.5 Flash,22,0,8.483295554917447e-08
+idea_generation,SSPT,Gemini 3 Pro,22,0,8.483295554917447e-08
+idea_generation,SSPT,GPT-5,22,0,8.483295554917447e-08
+idea_generation,SSPT,Fine-tuned GPT-4.1,22,0,6.332592694668904e-08
+infotainment,Profile1,Qwen3.5-9B,221,0,0.0
+infotainment,Profile1,GPT-4.1,221,0,0.0
+infotainment,Profile1,Random benchmark,221,0,0.0
+infotainment,Profile1,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile1,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile1,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile1,Gemini 3 Pro,221,0,0.0
+infotainment,Profile1,GPT-5,221,0,0.0
+infotainment,Profile1,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile2,Qwen3.5-9B,221,0,0.0
+infotainment,Profile2,GPT-4.1,221,0,0.0
+infotainment,Profile2,Random benchmark,221,0,0.0
+infotainment,Profile2,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile2,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile2,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile2,Gemini 3 Pro,221,0,0.0
+infotainment,Profile2,GPT-5,221,0,0.0
+infotainment,Profile2,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile3,Qwen3.5-9B,221,0,0.0
+infotainment,Profile3,GPT-4.1,221,0,0.0
+infotainment,Profile3,Random benchmark,221,0,0.0
+infotainment,Profile3,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile3,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile3,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile3,Gemini 3 Pro,221,0,0.0
+infotainment,Profile3,GPT-5,221,0,0.0
+infotainment,Profile3,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile4,Qwen3.5-9B,221,0,0.0
+infotainment,Profile4,GPT-4.1,221,0,0.0
+infotainment,Profile4,Random benchmark,221,0,0.0
+infotainment,Profile4,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile4,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile4,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile4,Gemini 3 Pro,221,0,0.0
+infotainment,Profile4,GPT-5,221,0,0.0
+infotainment,Profile4,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile5,Qwen3.5-9B,221,0,0.0
+infotainment,Profile5,GPT-4.1,221,0,0.0
+infotainment,Profile5,Random benchmark,221,0,0.0
+infotainment,Profile5,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile5,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile5,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile5,Gemini 3 Pro,221,0,0.0
+infotainment,Profile5,GPT-5,221,0,0.0
+infotainment,Profile5,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile6,Qwen3.5-9B,221,0,0.0
+infotainment,Profile6,GPT-4.1,221,0,0.0
+infotainment,Profile6,Random benchmark,221,0,0.0
+infotainment,Profile6,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile6,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile6,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile6,Gemini 3 Pro,221,0,0.0
+infotainment,Profile6,GPT-5,221,0,0.0
+infotainment,Profile6,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile7,Qwen3.5-9B,221,0,0.0
+infotainment,Profile7,GPT-4.1,221,0,0.0
+infotainment,Profile7,Random benchmark,221,0,0.0
+infotainment,Profile7,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile7,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile7,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile7,Gemini 3 Pro,221,0,0.0
+infotainment,Profile7,GPT-5,221,0,0.0
+infotainment,Profile7,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile8,Qwen3.5-9B,221,0,0.0
+infotainment,Profile8,GPT-4.1,221,0,0.0
+infotainment,Profile8,Random benchmark,221,0,0.0
+infotainment,Profile8,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile8,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile8,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile8,Gemini 3 Pro,221,0,0.0
+infotainment,Profile8,GPT-5,221,0,0.0
+infotainment,Profile8,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile9,Qwen3.5-9B,221,0,0.0
+infotainment,Profile9,GPT-4.1,221,0,0.0
+infotainment,Profile9,Random benchmark,221,0,0.0
+infotainment,Profile9,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile9,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile9,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile9,Gemini 3 Pro,221,0,0.0
+infotainment,Profile9,GPT-5,221,0,0.0
+infotainment,Profile9,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile10,Qwen3.5-9B,221,0,0.0
+infotainment,Profile10,GPT-4.1,221,0,0.0
+infotainment,Profile10,Random benchmark,221,0,0.0
+infotainment,Profile10,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile10,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile10,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile10,Gemini 3 Pro,221,0,0.0
+infotainment,Profile10,GPT-5,221,0,0.0
+infotainment,Profile10,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile11,Qwen3.5-9B,221,0,0.0
+infotainment,Profile11,GPT-4.1,221,0,0.0
+infotainment,Profile11,Random benchmark,221,0,0.0
+infotainment,Profile11,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile11,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile11,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile11,Gemini 3 Pro,221,0,0.0
+infotainment,Profile11,GPT-5,221,0,0.0
+infotainment,Profile11,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile12,Qwen3.5-9B,221,0,0.0
+infotainment,Profile12,GPT-4.1,221,0,0.0
+infotainment,Profile12,Random benchmark,221,0,0.0
+infotainment,Profile12,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile12,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile12,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile12,Gemini 3 Pro,221,0,0.0
+infotainment,Profile12,GPT-5,221,0,0.0
+infotainment,Profile12,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile13,Qwen3.5-9B,221,0,0.0
+infotainment,Profile13,GPT-4.1,221,0,0.0
+infotainment,Profile13,Random benchmark,221,0,0.0
+infotainment,Profile13,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile13,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile13,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile13,Gemini 3 Pro,221,0,0.0
+infotainment,Profile13,GPT-5,221,0,0.0
+infotainment,Profile13,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile14,Qwen3.5-9B,221,0,0.0
+infotainment,Profile14,GPT-4.1,221,0,0.0
+infotainment,Profile14,Random benchmark,221,0,0.0
+infotainment,Profile14,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile14,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile14,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile14,Gemini 3 Pro,221,0,0.0
+infotainment,Profile14,GPT-5,221,0,0.0
+infotainment,Profile14,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile15,Qwen3.5-9B,221,0,0.0
+infotainment,Profile15,GPT-4.1,221,0,0.0
+infotainment,Profile15,Random benchmark,221,0,0.0
+infotainment,Profile15,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile15,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile15,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile15,Gemini 3 Pro,221,0,0.0
+infotainment,Profile15,GPT-5,221,0,0.0
+infotainment,Profile15,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile16,Qwen3.5-9B,221,0,0.0
+infotainment,Profile16,GPT-4.1,221,0,0.0
+infotainment,Profile16,Random benchmark,221,0,0.0
+infotainment,Profile16,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile16,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile16,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile16,Gemini 3 Pro,221,0,0.0
+infotainment,Profile16,GPT-5,221,0,0.0
+infotainment,Profile16,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile17,Qwen3.5-9B,221,0,0.0
+infotainment,Profile17,GPT-4.1,221,0,0.0
+infotainment,Profile17,Random benchmark,221,0,0.0
+infotainment,Profile17,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile17,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile17,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile17,Gemini 3 Pro,221,0,0.0
+infotainment,Profile17,GPT-5,221,0,0.0
+infotainment,Profile17,Fine-tuned GPT-4.1,221,0,0.0
+infotainment,Profile18,Qwen3.5-9B,221,0,0.0
+infotainment,Profile18,GPT-4.1,221,0,0.0
+infotainment,Profile18,Random benchmark,221,0,0.0
+infotainment,Profile18,GPT-4.1 (Fig. 18),221,0,0.0
+infotainment,Profile18,DeepSeek-R1-0528,221,0,0.0
+infotainment,Profile18,Gemini 2.5 Flash,221,0,0.0
+infotainment,Profile18,Gemini 3 Pro,221,0,0.0
+infotainment,Profile18,GPT-5,221,0,0.0
+infotainment,Profile18,Fine-tuned GPT-4.1,221,0,0.0
+junk_fees,percent_correct,Qwen3.5-9B,285,0,0.0
+junk_fees,percent_correct,GPT-4.1,285,0,0.0
+junk_fees,percent_correct,Random benchmark,285,0,0.0
+junk_fees,percent_correct,GPT-4.1 (Fig. 18),285,0,0.0
+junk_fees,percent_correct,DeepSeek-R1-0528,285,0,0.0
+junk_fees,percent_correct,Gemini 2.5 Flash,285,0,0.0
+junk_fees,percent_correct,Gemini 3 Pro,285,0,0.0
+junk_fees,percent_correct,GPT-5,285,0,0.0
+junk_fees,percent_correct,Fine-tuned GPT-4.1,285,0,0.0
+junk_fees,fairness_average,Qwen3.5-9B,285,0,0.0
+junk_fees,fairness_average,GPT-4.1,285,0,0.0
+junk_fees,fairness_average,Random benchmark,285,0,0.0
+junk_fees,fairness_average,GPT-4.1 (Fig. 18),285,0,0.0
+junk_fees,fairness_average,DeepSeek-R1-0528,285,0,0.0
+junk_fees,fairness_average,Gemini 2.5 Flash,285,0,0.0
+junk_fees,fairness_average,Gemini 3 Pro,285,0,0.0
+junk_fees,fairness_average,GPT-5,285,0,0.0
+junk_fees,fairness_average,Fine-tuned GPT-4.1,285,0,0.0
+junk_fees,reg_support,Qwen3.5-9B,285,0,0.0
+junk_fees,reg_support,GPT-4.1,285,0,0.0
+junk_fees,reg_support,Random benchmark,285,0,0.0
+junk_fees,reg_support,GPT-4.1 (Fig. 18),285,0,0.0
+junk_fees,reg_support,DeepSeek-R1-0528,285,0,0.0
+junk_fees,reg_support,Gemini 2.5 Flash,285,0,0.0
+junk_fees,reg_support,Gemini 3 Pro,285,0,0.0
+junk_fees,reg_support,GPT-5,285,0,0.0
+junk_fees,reg_support,Fine-tuned GPT-4.1,285,0,0.0
+obedient_twins,task 1 - attitude_change,Qwen3.5-9B,460,0,0.0
+obedient_twins,task 1 - attitude_change,GPT-4.1,460,0,0.0
+obedient_twins,task 1 - attitude_change,Random benchmark,460,0,0.0
+obedient_twins,task 1 - attitude_change,GPT-4.1 (Fig. 18),460,0,0.0
+obedient_twins,task 1 - attitude_change,DeepSeek-R1-0528,460,0,0.0
+obedient_twins,task 1 - attitude_change,Gemini 2.5 Flash,460,0,0.0
+obedient_twins,task 1 - attitude_change,Gemini 3 Pro,460,0,0.0
+obedient_twins,task 1 - attitude_change,GPT-5,460,0,0.0
+obedient_twins,task 1 - attitude_change,Fine-tuned GPT-4.1,460,0,0.0
+obedient_twins,task 2 - S1,Qwen3.5-9B,460,0,0.0
+obedient_twins,task 2 - S1,GPT-4.1,460,0,0.0
+obedient_twins,task 2 - S1,Random benchmark,460,0,0.0
+obedient_twins,task 2 - S1,GPT-4.1 (Fig. 18),460,0,0.0
+obedient_twins,task 2 - S1,DeepSeek-R1-0528,460,0,0.0
+obedient_twins,task 2 - S1,Gemini 2.5 Flash,460,0,0.0
+obedient_twins,task 2 - S1,Gemini 3 Pro,460,0,0.0
+obedient_twins,task 2 - S1,GPT-5,460,0,0.0
+obedient_twins,task 2 - S1,Fine-tuned GPT-4.1,460,0,0.0
+obedient_twins,task 2 - S2,Qwen3.5-9B,460,0,0.0
+obedient_twins,task 2 - S2,GPT-4.1,460,0,0.0
+obedient_twins,task 2 - S2,Random benchmark,460,0,0.0
+obedient_twins,task 2 - S2,GPT-4.1 (Fig. 18),460,0,0.0
+obedient_twins,task 2 - S2,DeepSeek-R1-0528,460,0,0.0
+obedient_twins,task 2 - S2,Gemini 2.5 Flash,460,0,0.0
+obedient_twins,task 2 - S2,Gemini 3 Pro,460,0,0.0
+obedient_twins,task 2 - S2,GPT-5,460,0,0.0
+obedient_twins,task 2 - S2,Fine-tuned GPT-4.1,460,0,0.0
+obedient_twins,task 2 - S3,Qwen3.5-9B,460,0,0.0
+obedient_twins,task 2 - S3,GPT-4.1,460,0,0.0
+obedient_twins,task 2 - S3,Random benchmark,460,0,0.0
+obedient_twins,task 2 - S3,GPT-4.1 (Fig. 18),460,0,0.0
+obedient_twins,task 2 - S3,DeepSeek-R1-0528,460,0,0.0
+obedient_twins,task 2 - S3,Gemini 2.5 Flash,460,0,0.0
+obedient_twins,task 2 - S3,Gemini 3 Pro,460,0,0.0
+obedient_twins,task 2 - S3,GPT-5,460,0,0.0
+obedient_twins,task 2 - S3,Fine-tuned GPT-4.1,460,0,0.0
+obedient_twins,task 3 - S1,Qwen3.5-9B,460,0,0.0
+obedient_twins,task 3 - S1,GPT-4.1,460,0,0.0
+obedient_twins,task 3 - S1,Random benchmark,460,0,0.0
+obedient_twins,task 3 - S1,GPT-4.1 (Fig. 18),460,0,0.0
+obedient_twins,task 3 - S1,DeepSeek-R1-0528,460,0,0.0
+obedient_twins,task 3 - S1,Gemini 2.5 Flash,460,0,0.0
+obedient_twins,task 3 - S1,Gemini 3 Pro,460,0,0.0
+obedient_twins,task 3 - S1,GPT-5,460,0,0.0
+obedient_twins,task 3 - S1,Fine-tuned GPT-4.1,460,0,0.0
+obedient_twins,task 3 - S2,Qwen3.5-9B,460,0,0.0
+obedient_twins,task 3 - S2,GPT-4.1,460,0,0.0
+obedient_twins,task 3 - S2,Random benchmark,460,0,0.0
+obedient_twins,task 3 - S2,GPT-4.1 (Fig. 18),460,0,0.0
+obedient_twins,task 3 - S2,DeepSeek-R1-0528,460,0,0.0
+obedient_twins,task 3 - S2,Gemini 2.5 Flash,460,0,0.0
+obedient_twins,task 3 - S2,Gemini 3 Pro,460,0,0.0
+obedient_twins,task 3 - S2,GPT-5,460,0,0.0
+obedient_twins,task 3 - S2,Fine-tuned GPT-4.1,460,0,0.0
+obedient_twins,task 3 - S3,Qwen3.5-9B,460,0,0.0
+obedient_twins,task 3 - S3,GPT-4.1,460,0,0.0
+obedient_twins,task 3 - S3,Random benchmark,460,0,0.0
+obedient_twins,task 3 - S3,GPT-4.1 (Fig. 18),460,0,0.0
+obedient_twins,task 3 - S3,DeepSeek-R1-0528,460,0,0.0
+obedient_twins,task 3 - S3,Gemini 2.5 Flash,460,0,0.0
+obedient_twins,task 3 - S3,Gemini 3 Pro,460,0,0.0
+obedient_twins,task 3 - S3,GPT-5,460,0,0.0
+obedient_twins,task 3 - S3,Fine-tuned GPT-4.1,460,0,0.0
+preference_redistribution,Redistribution 1,Qwen3.5-9B,518,0,0.0
+preference_redistribution,Redistribution 1,GPT-4.1,518,0,0.0
+preference_redistribution,Redistribution 1,Random benchmark,518,0,0.0
+preference_redistribution,Redistribution 1,GPT-4.1 (Fig. 18),518,0,0.0
+preference_redistribution,Redistribution 1,DeepSeek-R1-0528,518,0,0.0
+preference_redistribution,Redistribution 1,Gemini 2.5 Flash,518,0,0.0
+preference_redistribution,Redistribution 1,Gemini 3 Pro,518,0,0.0
+preference_redistribution,Redistribution 1,GPT-5,518,0,0.0
+preference_redistribution,Redistribution 1,Fine-tuned GPT-4.1,518,0,0.0
+preference_redistribution,Redistribution 2,Qwen3.5-9B,515,0,0.0
+preference_redistribution,Redistribution 2,GPT-4.1,515,0,0.0
+preference_redistribution,Redistribution 2,Random benchmark,515,0,0.0
+preference_redistribution,Redistribution 2,GPT-4.1 (Fig. 18),515,0,0.0
+preference_redistribution,Redistribution 2,DeepSeek-R1-0528,515,0,0.0
+preference_redistribution,Redistribution 2,Gemini 2.5 Flash,515,0,0.0
+preference_redistribution,Redistribution 2,Gemini 3 Pro,515,0,0.0
+preference_redistribution,Redistribution 2,GPT-5,515,0,0.0
+preference_redistribution,Redistribution 2,Fine-tuned GPT-4.1,515,0,0.0
+preference_redistribution,Fairness,Qwen3.5-9B,520,0,0.0
+preference_redistribution,Fairness,GPT-4.1,520,0,0.0
+preference_redistribution,Fairness,Random benchmark,520,0,0.0
+preference_redistribution,Fairness,GPT-4.1 (Fig. 18),520,0,0.0
+preference_redistribution,Fairness,DeepSeek-R1-0528,520,0,0.0
+preference_redistribution,Fairness,Gemini 2.5 Flash,520,0,0.0
+preference_redistribution,Fairness,Gemini 3 Pro,520,0,0.0
+preference_redistribution,Fairness,GPT-5,520,0,0.0
+preference_redistribution,Fairness,Fine-tuned GPT-4.1,520,0,0.0
+preference_redistribution,Work vs Luck,Qwen3.5-9B,519,0,0.0
+preference_redistribution,Work vs Luck,GPT-4.1,519,0,0.0
+preference_redistribution,Work vs Luck,Random benchmark,519,0,0.0
+preference_redistribution,Work vs Luck,GPT-4.1 (Fig. 18),519,0,0.0
+preference_redistribution,Work vs Luck,DeepSeek-R1-0528,519,0,0.0
+preference_redistribution,Work vs Luck,Gemini 2.5 Flash,519,0,0.0
+preference_redistribution,Work vs Luck,Gemini 3 Pro,519,0,0.0
+preference_redistribution,Work vs Luck,GPT-5,519,0,0.0
+preference_redistribution,Work vs Luck,Fine-tuned GPT-4.1,519,0,0.0
+preference_redistribution,Father education,Qwen3.5-9B,532,0,0.0
+preference_redistribution,Father education,GPT-4.1,532,0,0.0
+preference_redistribution,Father education,Random benchmark,532,0,0.0
+preference_redistribution,Father education,GPT-4.1 (Fig. 18),532,0,0.0
+preference_redistribution,Father education,DeepSeek-R1-0528,532,0,0.0
+preference_redistribution,Father education,Gemini 2.5 Flash,532,0,0.0
+preference_redistribution,Father education,Gemini 3 Pro,532,0,0.0
+preference_redistribution,Father education,GPT-5,532,0,0.0
+preference_redistribution,Father education,Fine-tuned GPT-4.1,532,0,0.0
+preference_redistribution,Trust,Qwen3.5-9B,527,0,0.0
+preference_redistribution,Trust,GPT-4.1,527,0,0.0
+preference_redistribution,Trust,Random benchmark,527,0,0.0
+preference_redistribution,Trust,GPT-4.1 (Fig. 18),527,0,0.0
+preference_redistribution,Trust,DeepSeek-R1-0528,527,0,0.0
+preference_redistribution,Trust,Gemini 2.5 Flash,527,0,0.0
+preference_redistribution,Trust,Gemini 3 Pro,527,0,0.0
+preference_redistribution,Trust,GPT-5,527,0,0.0
+preference_redistribution,Trust,Fine-tuned GPT-4.1,527,0,0.0
+privacy,PPV,Qwen3.5-9B,566,0,0.0
+privacy,PPV,GPT-4.1,566,0,0.0
+privacy,PPV,Random benchmark,566,0,0.0
+privacy,PPV,GPT-4.1 (Fig. 18),566,0,0.0
+privacy,PPV,DeepSeek-R1-0528,566,0,0.0
+privacy,PPV,Gemini 2.5 Flash,566,0,0.0
+privacy,PPV,Gemini 3 Pro,566,0,0.0
+privacy,PPV,GPT-5,566,0,0.0
+privacy,PPV,Fine-tuned GPT-4.1,566,0,0.0
+promiscuous_donors,rating_1_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_1_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_1_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_1_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_1_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_1_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_1_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_1_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_1_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_2_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_2_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_2_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_2_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_2_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_2_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_2_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_2_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_2_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_3_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_3_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_3_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_3_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_3_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_3_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_3_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_3_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_3_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_4_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_4_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_4_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_4_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_4_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_4_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_4_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_4_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_4_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_5_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_5_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_5_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_5_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_5_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_5_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_5_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_5_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_5_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_6_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_6_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_6_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_6_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_6_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_6_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_6_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_6_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_6_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_7_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_7_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_7_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_7_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_7_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_7_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_7_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_7_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_7_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_8_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_8_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_8_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_8_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_8_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_8_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_8_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_8_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_8_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_9_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_9_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_9_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_9_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_9_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_9_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_9_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_9_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_9_1,Fine-tuned GPT-4.1,430,0,0.0
+promiscuous_donors,rating_10_1,Qwen3.5-9B,430,0,0.0
+promiscuous_donors,rating_10_1,GPT-4.1,430,0,0.0
+promiscuous_donors,rating_10_1,Random benchmark,430,0,0.0
+promiscuous_donors,rating_10_1,GPT-4.1 (Fig. 18),430,0,0.0
+promiscuous_donors,rating_10_1,DeepSeek-R1-0528,430,0,0.0
+promiscuous_donors,rating_10_1,Gemini 2.5 Flash,430,0,0.0
+promiscuous_donors,rating_10_1,Gemini 3 Pro,430,0,0.0
+promiscuous_donors,rating_10_1,GPT-5,430,0,0.0
+promiscuous_donors,rating_10_1,Fine-tuned GPT-4.1,430,0,0.0
+quantitative_intuition,Q_indiv_mean,Qwen3.5-9B,551,0,0.0
+quantitative_intuition,Q_indiv_mean,GPT-4.1,551,0,0.0
+quantitative_intuition,Q_indiv_mean,Random benchmark,551,0,0.0
+quantitative_intuition,Q_indiv_mean,GPT-4.1 (Fig. 18),551,0,0.0
+quantitative_intuition,Q_indiv_mean,DeepSeek-R1-0528,551,0,0.0
+quantitative_intuition,Q_indiv_mean,Gemini 2.5 Flash,551,0,0.0
+quantitative_intuition,Q_indiv_mean,Gemini 3 Pro,551,0,0.0
+quantitative_intuition,Q_indiv_mean,GPT-5,551,0,0.0
+quantitative_intuition,Q_indiv_mean,Fine-tuned GPT-4.1,551,0,0.0
+quantitative_intuition,I_indiv_mean,Qwen3.5-9B,551,0,0.0
+quantitative_intuition,I_indiv_mean,GPT-4.1,551,0,0.0
+quantitative_intuition,I_indiv_mean,Random benchmark,551,0,0.0
+quantitative_intuition,I_indiv_mean,GPT-4.1 (Fig. 18),551,0,0.0
+quantitative_intuition,I_indiv_mean,DeepSeek-R1-0528,551,0,0.0
+quantitative_intuition,I_indiv_mean,Gemini 2.5 Flash,551,0,0.0
+quantitative_intuition,I_indiv_mean,Gemini 3 Pro,551,0,0.0
+quantitative_intuition,I_indiv_mean,GPT-5,551,0,0.0
+quantitative_intuition,I_indiv_mean,Fine-tuned GPT-4.1,551,0,0.0
+quantitative_intuition,Q_org_mean,Qwen3.5-9B,551,0,0.0
+quantitative_intuition,Q_org_mean,GPT-4.1,551,0,0.0
+quantitative_intuition,Q_org_mean,Random benchmark,551,0,0.0
+quantitative_intuition,Q_org_mean,GPT-4.1 (Fig. 18),551,0,0.0
+quantitative_intuition,Q_org_mean,DeepSeek-R1-0528,551,0,0.0
+quantitative_intuition,Q_org_mean,Gemini 2.5 Flash,551,0,0.0
+quantitative_intuition,Q_org_mean,Gemini 3 Pro,551,0,0.0
+quantitative_intuition,Q_org_mean,GPT-5,551,0,0.0
+quantitative_intuition,Q_org_mean,Fine-tuned GPT-4.1,551,0,0.0
+quantitative_intuition,I_org_mean,Qwen3.5-9B,551,0,0.0
+quantitative_intuition,I_org_mean,GPT-4.1,551,0,0.0
+quantitative_intuition,I_org_mean,Random benchmark,551,0,0.0
+quantitative_intuition,I_org_mean,GPT-4.1 (Fig. 18),551,0,0.0
+quantitative_intuition,I_org_mean,DeepSeek-R1-0528,551,0,0.0
+quantitative_intuition,I_org_mean,Gemini 2.5 Flash,551,0,0.0
+quantitative_intuition,I_org_mean,Gemini 3 Pro,551,0,0.0
+quantitative_intuition,I_org_mean,GPT-5,551,0,0.0
+quantitative_intuition,I_org_mean,Fine-tuned GPT-4.1,551,0,0.0
+quantitative_intuition,scenario_close_QI,Qwen3.5-9B,551,0,0.0
+quantitative_intuition,scenario_close_QI,GPT-4.1,551,0,0.0
+quantitative_intuition,scenario_close_QI,Random benchmark,551,0,0.0
+quantitative_intuition,scenario_close_QI,GPT-4.1 (Fig. 18),551,0,0.0
+quantitative_intuition,scenario_close_QI,DeepSeek-R1-0528,551,0,0.0
+quantitative_intuition,scenario_close_QI,Gemini 2.5 Flash,551,0,0.0
+quantitative_intuition,scenario_close_QI,Gemini 3 Pro,551,0,0.0
+quantitative_intuition,scenario_close_QI,GPT-5,551,0,0.0
+quantitative_intuition,scenario_close_QI,Fine-tuned GPT-4.1,551,0,0.0
+quantitative_intuition,scenario_open_QI,Qwen3.5-9B,0,0,
+quantitative_intuition,scenario_open_QI,GPT-4.1,0,0,
+quantitative_intuition,scenario_open_QI,Random benchmark,0,0,
+quantitative_intuition,scenario_open_QI,GPT-4.1 (Fig. 18),0,0,
+quantitative_intuition,scenario_open_QI,DeepSeek-R1-0528,0,0,
+quantitative_intuition,scenario_open_QI,Gemini 2.5 Flash,0,0,
+quantitative_intuition,scenario_open_QI,Gemini 3 Pro,0,0,
+quantitative_intuition,scenario_open_QI,GPT-5,0,0,
+quantitative_intuition,scenario_open_QI,Fine-tuned GPT-4.1,0,0,
+recommendation_algorithms,usage_TikTok,Qwen3.5-9B,1,0,0.0
+recommendation_algorithms,usage_TikTok,GPT-4.1,1,0,0.0
+recommendation_algorithms,usage_TikTok,Random benchmark,1,0,0.0
+recommendation_algorithms,usage_TikTok,GPT-4.1 (Fig. 18),1,0,0.0
+recommendation_algorithms,usage_TikTok,DeepSeek-R1-0528,1,0,0.0
+recommendation_algorithms,usage_TikTok,Gemini 2.5 Flash,1,0,0.0
+recommendation_algorithms,usage_TikTok,Gemini 3 Pro,1,0,0.0
+recommendation_algorithms,usage_TikTok,GPT-5,1,0,0.0
+recommendation_algorithms,usage_TikTok,Fine-tuned GPT-4.1,1,0,0.0
+recommendation_algorithms,usage_Netflix,Qwen3.5-9B,124,0,0.0
+recommendation_algorithms,usage_Netflix,GPT-4.1,124,0,0.0
+recommendation_algorithms,usage_Netflix,Random benchmark,124,0,0.0
+recommendation_algorithms,usage_Netflix,GPT-4.1 (Fig. 18),124,0,0.0
+recommendation_algorithms,usage_Netflix,DeepSeek-R1-0528,124,0,0.0
+recommendation_algorithms,usage_Netflix,Gemini 2.5 Flash,124,0,0.0
+recommendation_algorithms,usage_Netflix,Gemini 3 Pro,124,0,0.0
+recommendation_algorithms,usage_Netflix,GPT-5,124,0,0.0
+recommendation_algorithms,usage_Netflix,Fine-tuned GPT-4.1,124,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,Qwen3.5-9B,1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,GPT-4.1,1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,Random benchmark,1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,GPT-4.1 (Fig. 18),1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,DeepSeek-R1-0528,1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,Gemini 2.5 Flash,1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,Gemini 3 Pro,1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,GPT-5,1,0,0.0
+recommendation_algorithms,algo_knowledge_TikTok,Fine-tuned GPT-4.1,1,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,Qwen3.5-9B,131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,GPT-4.1,131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,Random benchmark,131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,GPT-4.1 (Fig. 18),131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,DeepSeek-R1-0528,131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,Gemini 2.5 Flash,131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,Gemini 3 Pro,131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,GPT-5,131,0,0.0
+recommendation_algorithms,algo_knowledge_Netflix,Fine-tuned GPT-4.1,131,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,Qwen3.5-9B,1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,GPT-4.1,1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,Random benchmark,1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,GPT-4.1 (Fig. 18),1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,DeepSeek-R1-0528,1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,Gemini 2.5 Flash,1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,Gemini 3 Pro,1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,GPT-5,1,0,0.0
+recommendation_algorithms,strategization_type1_TikTok,Fine-tuned GPT-4.1,1,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,Qwen3.5-9B,131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,GPT-4.1,131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,Random benchmark,131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,GPT-4.1 (Fig. 18),131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,DeepSeek-R1-0528,131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,Gemini 2.5 Flash,131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,Gemini 3 Pro,131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,GPT-5,131,0,0.0
+recommendation_algorithms,strategization_type1_Netflix,Fine-tuned GPT-4.1,131,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,Qwen3.5-9B,1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,GPT-4.1,1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,Random benchmark,1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,GPT-4.1 (Fig. 18),1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,DeepSeek-R1-0528,1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,Gemini 2.5 Flash,1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,Gemini 3 Pro,1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,GPT-5,1,0,0.0
+recommendation_algorithms,strategization_type2_TikTok,Fine-tuned GPT-4.1,1,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,Qwen3.5-9B,131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,GPT-4.1,131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,Random benchmark,131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,GPT-4.1 (Fig. 18),131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,DeepSeek-R1-0528,131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,Gemini 2.5 Flash,131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,Gemini 3 Pro,131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,GPT-5,131,0,0.0
+recommendation_algorithms,strategization_type2_Netflix,Fine-tuned GPT-4.1,131,0,0.0
+recommendation_algorithms,pref_control_TikTok,Qwen3.5-9B,1,0,0.0
+recommendation_algorithms,pref_control_TikTok,GPT-4.1,1,0,0.0
+recommendation_algorithms,pref_control_TikTok,Random benchmark,1,0,0.0
+recommendation_algorithms,pref_control_TikTok,GPT-4.1 (Fig. 18),1,0,0.0
+recommendation_algorithms,pref_control_TikTok,DeepSeek-R1-0528,1,0,0.0
+recommendation_algorithms,pref_control_TikTok,Gemini 2.5 Flash,1,0,0.0
+recommendation_algorithms,pref_control_TikTok,Gemini 3 Pro,1,0,0.0
+recommendation_algorithms,pref_control_TikTok,GPT-5,1,0,0.0
+recommendation_algorithms,pref_control_TikTok,Fine-tuned GPT-4.1,1,0,0.0
+recommendation_algorithms,pref_control_Netflix,Qwen3.5-9B,131,0,0.0
+recommendation_algorithms,pref_control_Netflix,GPT-4.1,131,0,0.0
+recommendation_algorithms,pref_control_Netflix,Random benchmark,131,0,0.0
+recommendation_algorithms,pref_control_Netflix,GPT-4.1 (Fig. 18),131,0,0.0
+recommendation_algorithms,pref_control_Netflix,DeepSeek-R1-0528,131,0,0.0
+recommendation_algorithms,pref_control_Netflix,Gemini 2.5 Flash,131,0,0.0
+recommendation_algorithms,pref_control_Netflix,Gemini 3 Pro,131,0,0.0
+recommendation_algorithms,pref_control_Netflix,GPT-5,131,0,0.0
+recommendation_algorithms,pref_control_Netflix,Fine-tuned GPT-4.1,131,0,0.0
+story_beliefs,Achap1_val,Qwen3.5-9B,146,0,0.0
+story_beliefs,Achap1_val,GPT-4.1,146,0,0.0
+story_beliefs,Achap1_val,Random benchmark,146,0,0.0
+story_beliefs,Achap1_val,GPT-4.1 (Fig. 18),146,0,0.0
+story_beliefs,Achap1_val,DeepSeek-R1-0528,146,0,0.0
+story_beliefs,Achap1_val,Gemini 2.5 Flash,146,0,0.0
+story_beliefs,Achap1_val,Gemini 3 Pro,146,0,0.0
+story_beliefs,Achap1_val,GPT-5,146,0,0.0
+story_beliefs,Achap1_val,Fine-tuned GPT-4.1,146,0,0.0
+story_beliefs,Achap1_aro,Qwen3.5-9B,146,0,0.0
+story_beliefs,Achap1_aro,GPT-4.1,146,0,0.0
+story_beliefs,Achap1_aro,Random benchmark,146,0,0.0
+story_beliefs,Achap1_aro,GPT-4.1 (Fig. 18),146,0,0.0
+story_beliefs,Achap1_aro,DeepSeek-R1-0528,146,0,0.0
+story_beliefs,Achap1_aro,Gemini 2.5 Flash,146,0,0.0
+story_beliefs,Achap1_aro,Gemini 3 Pro,146,0,0.0
+story_beliefs,Achap1_aro,GPT-5,146,0,0.0
+story_beliefs,Achap1_aro,Fine-tuned GPT-4.1,146,0,0.0
+story_beliefs,Achap2_val,Qwen3.5-9B,145,0,0.0
+story_beliefs,Achap2_val,GPT-4.1,145,0,0.0
+story_beliefs,Achap2_val,Random benchmark,145,0,0.0
+story_beliefs,Achap2_val,GPT-4.1 (Fig. 18),145,0,0.0
+story_beliefs,Achap2_val,DeepSeek-R1-0528,145,0,0.0
+story_beliefs,Achap2_val,Gemini 2.5 Flash,145,0,0.0
+story_beliefs,Achap2_val,Gemini 3 Pro,145,0,0.0
+story_beliefs,Achap2_val,GPT-5,145,0,0.0
+story_beliefs,Achap2_val,Fine-tuned GPT-4.1,145,0,0.0
+story_beliefs,Achap2_aro,Qwen3.5-9B,145,0,0.0
+story_beliefs,Achap2_aro,GPT-4.1,145,0,0.0
+story_beliefs,Achap2_aro,Random benchmark,145,0,0.0
+story_beliefs,Achap2_aro,GPT-4.1 (Fig. 18),145,0,0.0
+story_beliefs,Achap2_aro,DeepSeek-R1-0528,145,0,0.0
+story_beliefs,Achap2_aro,Gemini 2.5 Flash,145,0,0.0
+story_beliefs,Achap2_aro,Gemini 3 Pro,145,0,0.0
+story_beliefs,Achap2_aro,GPT-5,145,0,0.0
+story_beliefs,Achap2_aro,Fine-tuned GPT-4.1,145,0,0.0
+story_beliefs,Bchap1_val,Qwen3.5-9B,146,0,0.0
+story_beliefs,Bchap1_val,GPT-4.1,146,0,0.0
+story_beliefs,Bchap1_val,Random benchmark,146,0,0.0
+story_beliefs,Bchap1_val,GPT-4.1 (Fig. 18),146,0,0.0
+story_beliefs,Bchap1_val,DeepSeek-R1-0528,146,0,0.0
+story_beliefs,Bchap1_val,Gemini 2.5 Flash,146,0,0.0
+story_beliefs,Bchap1_val,Gemini 3 Pro,146,0,0.0
+story_beliefs,Bchap1_val,GPT-5,146,0,0.0
+story_beliefs,Bchap1_val,Fine-tuned GPT-4.1,146,0,0.0
+story_beliefs,Bchap1_aro,Qwen3.5-9B,145,0,0.0
+story_beliefs,Bchap1_aro,GPT-4.1,145,0,0.0
+story_beliefs,Bchap1_aro,Random benchmark,145,0,0.0
+story_beliefs,Bchap1_aro,GPT-4.1 (Fig. 18),145,0,0.0
+story_beliefs,Bchap1_aro,DeepSeek-R1-0528,145,0,0.0
+story_beliefs,Bchap1_aro,Gemini 2.5 Flash,145,0,0.0
+story_beliefs,Bchap1_aro,Gemini 3 Pro,145,0,0.0
+story_beliefs,Bchap1_aro,GPT-5,145,0,0.0
+story_beliefs,Bchap1_aro,Fine-tuned GPT-4.1,145,0,0.0
+story_beliefs,Bchap2_val,Qwen3.5-9B,146,0,0.0
+story_beliefs,Bchap2_val,GPT-4.1,146,0,0.0
+story_beliefs,Bchap2_val,Random benchmark,146,0,0.0
+story_beliefs,Bchap2_val,GPT-4.1 (Fig. 18),146,0,0.0
+story_beliefs,Bchap2_val,DeepSeek-R1-0528,146,0,0.0
+story_beliefs,Bchap2_val,Gemini 2.5 Flash,146,0,0.0
+story_beliefs,Bchap2_val,Gemini 3 Pro,146,0,0.0
+story_beliefs,Bchap2_val,GPT-5,146,0,0.0
+story_beliefs,Bchap2_val,Fine-tuned GPT-4.1,146,0,0.0
+story_beliefs,Bchap2_aro,Qwen3.5-9B,146,0,0.0
+story_beliefs,Bchap2_aro,GPT-4.1,146,0,0.0
+story_beliefs,Bchap2_aro,Random benchmark,146,0,0.0
+story_beliefs,Bchap2_aro,GPT-4.1 (Fig. 18),146,0,0.0
+story_beliefs,Bchap2_aro,DeepSeek-R1-0528,146,0,0.0
+story_beliefs,Bchap2_aro,Gemini 2.5 Flash,146,0,0.0
+story_beliefs,Bchap2_aro,Gemini 3 Pro,146,0,0.0
+story_beliefs,Bchap2_aro,GPT-5,146,0,0.0
+story_beliefs,Bchap2_aro,Fine-tuned GPT-4.1,146,0,0.0
+targeting_fairness,fair1,Qwen3.5-9B,357,0,0.0
+targeting_fairness,fair1,GPT-4.1,357,0,0.0
+targeting_fairness,fair1,Random benchmark,357,0,0.0
+targeting_fairness,fair1,GPT-4.1 (Fig. 18),357,0,0.0
+targeting_fairness,fair1,DeepSeek-R1-0528,357,0,0.0
+targeting_fairness,fair1,Gemini 2.5 Flash,357,0,0.0
+targeting_fairness,fair1,Gemini 3 Pro,357,0,0.0
+targeting_fairness,fair1,GPT-5,357,0,0.0
+targeting_fairness,fair1,Fine-tuned GPT-4.1,357,0,0.0
