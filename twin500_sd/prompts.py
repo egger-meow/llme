@@ -49,10 +49,17 @@ class PromptRecord:
     survey_json_raw: str
 
 
-def load_study_config(study: str) -> StudyConfig:
-    yaml_path = UPSTREAM_DIR / "configs" / study / f"{study}_deepseek.yaml"
-    if not yaml_path.is_file():
-        yaml_path = UPSTREAM_DIR / "configs" / study / f"{study}.yaml"
+def load_study_config(study: str, prompt_variant: str = "default") -> StudyConfig:
+    if prompt_variant == "default":
+        yaml_path = UPSTREAM_DIR / "configs" / study / f"{study}_deepseek.yaml"
+        if not yaml_path.is_file():
+            yaml_path = UPSTREAM_DIR / "configs" / study / f"{study}.yaml"
+    elif prompt_variant == "ft_json_reminder":
+        yaml_path = UPSTREAM_DIR / "configs" / study / f"{study}_full_persona_fine_tuned_temperature_0.yaml"
+        if not yaml_path.is_file():
+            yaml_path = UPSTREAM_DIR / "configs" / study / f"{study}_full_persona_fine_tuned_temperature_7_jsonforced.yaml"
+    else:
+        raise ValueError(f"Unsupported prompt_variant: {prompt_variant}")
     if not yaml_path.is_file():
         raise FileNotFoundError(f"Study config YAML not found for '{study}' in {UPSTREAM_DIR / 'configs' / study}")
 
@@ -120,8 +127,12 @@ def compute_prompt_hash(system_prompt: str, user_prompt: str) -> str:
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
 
-def build_study_prompts(study: str, personas: dict[str, str] | None = None) -> tuple[StudyConfig, list[PromptRecord]]:
-    cfg = load_study_config(study)
+def build_study_prompts(
+    study: str,
+    personas: dict[str, str] | None = None,
+    prompt_variant: str = "default",
+) -> tuple[StudyConfig, list[PromptRecord]]:
+    cfg = load_study_config(study, prompt_variant=prompt_variant)
     parquet_path = MEGA_STUDY_DATA_DIR / f"{study}-00000-of-00001.parquet"
     if not parquet_path.is_file():
         raise FileNotFoundError(f"Missing study parquet: {parquet_path}. Run `fetch --study {study}` first.")

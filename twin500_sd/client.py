@@ -31,6 +31,7 @@ def discover_vllm_endpoint(
     preferred_endpoint: str = DEFAULT_VLLM_ENDPOINT,
     api_key: str | None = None,
     port_range: tuple[int, int] = (8768, 8775),
+    model_id: str | None = None,
 ) -> tuple[str, dict[str, Any]]:
     key = api_key or load_api_key()
     candidates = [preferred_endpoint.rstrip("/")]
@@ -44,11 +45,16 @@ def discover_vllm_endpoint(
         try:
             payload = query_models(ep, key, timeout=5.0)
             data = payload.get("data", [])
-            if data:
+            if not data:
+                continue
+            if model_id is None:
                 return ep, data[0]
+            for item in data:
+                if str(item.get("id")) == model_id:
+                    return ep, item
         except Exception as exc:
             last_err = exc
-    raise RuntimeError(f"No reachable vLLM server found in {candidates}: {last_err}")
+    raise RuntimeError(f"No reachable vLLM server found for model={model_id!r} in {candidates}: {last_err}")
 
 
 async def async_chat_completion(
@@ -62,6 +68,7 @@ async def async_chat_completion(
     max_tokens: int = 16384,
     enable_thinking: bool = False,
     seed: int | None = 42,
+    response_format: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     url = endpoint.rstrip("/") + "/chat/completions"
     body: dict[str, Any] = {
@@ -76,6 +83,8 @@ async def async_chat_completion(
     }
     if seed is not None:
         body["seed"] = seed
+    if response_format is not None:
+        body["response_format"] = response_format
 
     t0 = time.perf_counter()
     resp = await client.post(

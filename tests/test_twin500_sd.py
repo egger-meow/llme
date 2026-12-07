@@ -13,6 +13,16 @@ import numpy as np
 
 from twin500_sd.constants import normalize_pid
 from twin500_sd.evaluate import _filter_strict_twin_csv
+from twin500_sd.finetune_data import (
+    lossless_compact_persona,
+    mask_answers,
+    split_persona_into_question_chunks,
+)
+from twin500_sd.finetune_eval import (
+    decompose_variance,
+    outcome_arm_for_pid,
+    run_paired_bootstrap,
+)
 from twin500_sd.metrics import compute_sd_metrics
 from twin500_sd.parse_and_impute import (
     clear_all_answers,
@@ -305,6 +315,56 @@ class TestVectorAndFig17Metrics(unittest.TestCase):
         self.assertEqual(dist["n_lt_1"], 3)
         self.assertEqual(dist["n_gt_1"], 2)
         self.assertEqual(dist["n_eq_0"], 1)
+
+
+class TestFinetuneDataAndEval(unittest.TestCase):
+    def test_lossless_compact_and_mask_preserves_all_questions(self) -> None:
+        raw = (
+            "Q1 text?\nQuestion Type: Single Choice\nOptions:\n  1 - Yes\n  2 - No\nAnswer: 1 - Yes\n\n"
+            "Q2 text?\nQuestion Type: Single Choice\nOptions:\n  1 - Low\n  2 - High\nAnswer: 2 - High\n\n"
+            "Q3 text?\nQuestion Type: Text\nAnswer: Something   extra\n"
+        )
+        compact = lossless_compact_persona(raw)
+        masked = mask_answers(compact)
+        self.assertEqual(compact.count("\nAnswer:"), 3)
+        self.assertEqual(masked.count("\nAnswer: [Masked]"), 3)
+        self.assertIn("Q2 text?", masked)
+        self.assertIn("Q3 text?", masked)
+        chunks = split_persona_into_question_chunks(compact, n_chunks=3)
+        self.assertEqual(len(chunks), 3)
+        self.assertEqual(sum(c.count("Answer:") for c in chunks), 3)
+
+    def test_law_of_total_variance_and_bootstrap_determinism(self) -> None:
+        vals = np.array([1.0, 3.0, 7.0, 9.0])
+        grp = np.array([0, 0, 1, 1])
+        dec = decompose_variance(vals, grp)
+        self.assertAlmostEqual(dec["v_total"], dec["v_within"] + dec["v_between"])
+        self.assertAlmostEqual(dec["within_sd"], 1.0)
+        self.assertAlmostEqual(dec["between_sd"], 3.0)
+        self.assertEqual(outcome_arm_for_pid("hiring_algorithms", "job2_item3", "p1", {"p1": "AlgorithmicHiring"}), "team")
+        self.assertEqual(outcome_arm_for_pid("hiring_algorithms", "Q6", "p1", {"p1": "AlgorithmicHiring"}), "ALL")
+
+        ov = [
+            {
+                "study": "targeting_fairness",
+                "outcome": "fair1",
+                "dv_min": 1.0,
+                "dv_max": 9.0,
+                "dv_range": 8.0,
+                "pids": ["1", "2", "3", "4"],
+                "sample_arms": {"1": "S1", "2": "S1", "3": "S2", "4": "S2"},
+                "arm_codes": np.array([0, 0, 1, 1]),
+                "human": np.array([2.0, 4.0, 6.0, 8.0]),
+                "models": {
+                    "Qwen3.5-9B (Orig, T=0)": np.array([3.0, 3.5, 6.5, 7.0]),
+                    "Qwen3.5-9B (FT-64, T=0)": np.array([2.2, 3.8, 6.2, 7.8]),
+                },
+            }
+        ]
+        df1, _ = run_paired_bootstrap(ov, ["Qwen3.5-9B (Orig, T=0)", "Qwen3.5-9B (FT-64, T=0)"], n_boot=50, seed=42)
+        df2, _ = run_paired_bootstrap(ov, ["Qwen3.5-9B (Orig, T=0)", "Qwen3.5-9B (FT-64, T=0)"], n_boot=50, seed=42)
+        self.assertTrue(df1.equals(df2))
+        self.assertIn("Qwen_FT_minus_Orig", set(df1["subject"]))
 
 
 if __name__ == "__main__":

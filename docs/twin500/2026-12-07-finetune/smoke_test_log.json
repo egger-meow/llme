@@ -1,0 +1,101 @@
+{
+  "timestamp_utc": "2026-12-07T08:43:51.927453+00:00",
+  "smoke_test": true,
+  "base_alias": "qwen3.5-9b",
+  "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "base_path": "/home/cthou/NAS2/cthou/llm/models/base/Qwen3.5-9B",
+  "adapter_alias": "qwen3.5-9b-twin500-ft64",
+  "precision": "bf16",
+  "lora": {
+    "r": 16,
+    "alpha": 16,
+    "dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "trainable_params": 29097984,
+    "total_params": 9438911728,
+    "trainable_pct": 0.3083
+  },
+  "hyperparameters": {
+    "epochs": 3.0,
+    "per_device_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 4,
+    "planned_total_steps": 48,
+    "actual_steps": 2,
+    "learning_rate": 0.0001,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "optim": "adamw_8bit",
+    "max_seq_len": 70000,
+    "completion_only": true,
+    "enable_thinking": false,
+    "seed": 42
+  },
+  "train_dataset": {
+    "path": "/mnt/NAS2/cthou/llme/ref/twin500_sd/finetune/train_64_full_compact.jsonl",
+    "n_examples": 64,
+    "truncated_n": 0,
+    "seq_tokens_min": 67087,
+    "seq_tokens_mean": 67707.6,
+    "seq_tokens_max": 68365,
+    "supervised_tokens_min": 34183,
+    "supervised_tokens_mean": 34522.7,
+    "supervised_tokens_max": 35008
+  },
+  "val_dataset": {
+    "path": "/mnt/NAS2/cthou/llme/ref/twin500_sd/finetune/val_8_full_compact.jsonl",
+    "n_examples": 8,
+    "truncated_n": 0,
+    "seq_tokens_min": 67485,
+    "seq_tokens_mean": 67705.5,
+    "seq_tokens_max": 68035,
+    "supervised_tokens_min": 34427,
+    "supervised_tokens_mean": 34525.6,
+    "supervised_tokens_max": 34680
+  },
+  "telemetry": {
+    "gpu_name": "NVIDIA GeForce RTX 5090",
+    "load_sec": 23.54,
+    "train_sec": 293.86,
+    "mean_step_sec": 142.1,
+    "projected_full_run_min": 113.68,
+    "peak_vram_allocated_gb": 25.275,
+    "peak_vram_reserved_gb": 27.223,
+    "train_loss": 0.0328853577375412,
+    "eval_metrics": null,
+    "log_history": [
+      {
+        "loss": 0.03287548944354057,
+        "grad_norm": 0.14083990454673767,
+        "learning_rate": 0.0,
+        "epoch": 0.0625,
+        "step": 1
+      },
+      {
+        "loss": 0.032895226031541824,
+        "grad_norm": 0.10580967366695404,
+        "learning_rate": 0.0001,
+        "epoch": 0.125,
+        "step": 2
+      },
+      {
+        "train_runtime": 287.7317,
+        "train_samples_per_second": 0.028,
+        "train_steps_per_second": 0.007,
+        "total_flos": 2.73904557298128e+16,
+        "train_loss": 0.0328853577375412,
+        "epoch": 0.125,
+        "step": 2
+      }
+    ]
+  }
+}

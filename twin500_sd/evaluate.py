@@ -38,7 +38,7 @@ from .runner import SUCCESS_STATUSES
 
 def _filter_strict_twin_csv(study: str, twin_csv: Path) -> list[str]:
     """Drop incomplete rows only for studies whose official evaluator asserts fixed non-NaN item counts."""
-    if study not in ("junk_fees", "idea_evaluation"):
+    if study not in ("junk_fees", "idea_evaluation", "privacy"):
         return []
 
     with twin_csv.open("r", encoding="utf-8", newline="") as f:
@@ -71,6 +71,15 @@ def _filter_strict_twin_csv(study: str, twin_csv: Path) -> list[str]:
         for row in rows[3:]:
             n_rat = sum(1 for i in r_idxs if i < len(row) and row[i].strip() != "")
             if n_rat == 20:
+                kept.append(row)
+            else:
+                dropped.append(row[twin_idx])
+    elif study == "privacy":
+        ppv_names = {"Q11_1", "Q138_1", "Q140_1", "Q142_1", "Q2_1", "Q2_1.1"}
+        ppv_idxs = [i for i, h in enumerate(headers) if h in ppv_names]
+        for row in rows[3:]:
+            n_ppv = sum(1 for i in ppv_idxs if i < len(row) and row[i].strip() != "")
+            if n_ppv == 1:
                 kept.append(row)
             else:
                 dropped.append(row[twin_idx])
@@ -185,7 +194,13 @@ def _baseline_comparison_for_study(
     return out
 
 
-def score_study_run(run_name: str, study: str, *, completed_only: bool = False) -> dict[str, Any]:
+def score_study_run(
+    run_name: str,
+    study: str,
+    *,
+    completed_only: bool = False,
+    target_pids: set[str] | None = None,
+) -> dict[str, Any]:
     run_study_dir = RUNS_DIR / run_name / study
     db_path = run_study_dir / "records.sqlite"
     if not db_path.is_file():
@@ -193,6 +208,8 @@ def score_study_run(run_name: str, study: str, *, completed_only: bool = False) 
 
     parquet_path = MEGA_STUDY_DATA_DIR / f"{study}-00000-of-00001.parquet"
     df_pq = pd.read_parquet(parquet_path)
+    if target_pids is not None:
+        df_pq = df_pq[df_pq["PID"].map(normalize_pid).isin(target_pids)].copy()
 
     conn = sqlite3.connect(str(db_path))
     try:
@@ -235,16 +252,18 @@ def score_study_run(run_name: str, study: str, *, completed_only: bool = False) 
                 twin_records.append((pid, impute_survey_json(sj_raw, None)))
 
     tmpl = find_reference_csv_template(study)
-    human_csv = run_study_dir / "human_answers.csv"
-    twin_csv = run_study_dir / "qwen_twin_answers.csv"
+    suffix = "_sub100" if target_pids is not None else ""
+    human_csv = run_study_dir / f"human_answers{suffix}.csv"
+    twin_csv = run_study_dir / f"qwen_twin_answers{suffix}.csv"
     export_survey_jsons_to_eval_csv(twin_records, study=study, out_csv=twin_csv, template_csv=tmpl)
     dropped_incomplete_pids = _filter_strict_twin_csv(study, twin_csv)
-    if completed_only:
+    if completed_only or dropped_incomplete_pids:
         kept = valid_pids.difference(map(normalize_pid, dropped_incomplete_pids))
-        human_records = [(pid, survey) for pid, survey in human_records if pid in kept]
+        if completed_only:
+            human_records = [(pid, survey) for pid, survey in human_records if pid in kept]
     export_survey_jsons_to_eval_csv(human_records, study=study, out_csv=human_csv, template_csv=tmpl)
 
-    eval_dir = run_study_dir / "eval"
+    eval_dir = run_study_dir / f"eval{suffix}"
     ind_csv, meta_csv = run_official_mega_eval(
         study=study,
         human_csv=human_csv,
@@ -306,7 +325,8 @@ def score_study_run(run_name: str, study: str, *, completed_only: bool = False) 
         "eval_individual_csv": str(ind_csv),
         "eval_meta_csv": str(meta_csv),
     }
-    (run_study_dir / "score_summary.json").write_text(
+    summary_name = f"score_summary{'_sub100' if target_pids is not None else ''}.json"
+    (run_study_dir / summary_name).write_text(
         json.dumps(report, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )

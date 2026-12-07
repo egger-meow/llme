@@ -11,10 +11,12 @@ import numpy as np
 from .constants import DEFAULT_VLLM_ENDPOINT, RUNS_DIR, STUDIES
 from .evaluate import golden_human_roundtrip_check, score_study_run
 from .fetch_data import fetch_all
+from .finetune_data import prepare_finetune_bundle
+from .finetune_eval import generate_finetune_eval_report
 from .metrics import verify_upstream_baselines
 from .prompts import build_study_prompts, count_chat_tokens, load_full_personas
 from .report_fig17 import generate_fig17_reports
-from .runner import run_studies
+from .runner import load_target_pids_by_study, run_studies
 
 
 def resolve_studies(study: str | None, all_studies: bool) -> list[str]:
@@ -107,11 +109,23 @@ def cmd_preflight(args: argparse.Namespace) -> int:
 
 
 def cmd_run(args: argparse.Namespace) -> int:
-    studies = resolve_studies(args.study, args.all_studies)
+    from pathlib import Path
+
+    pids_by_study = load_target_pids_by_study(Path(args.pids_file)) if args.pids_file else None
+    if args.all_studies:
+        studies = list(STUDIES)
+    elif args.study:
+        studies = resolve_studies(args.study, False)
+    elif pids_by_study:
+        studies = [s for s in STUDIES if s in pids_by_study]
+    else:
+        raise SystemExit("Specify --study <name>, --all-studies, or --pids-file <manifest.json>")
+
     summaries = run_studies(
         run_name=args.run,
         studies=studies,
         endpoint=args.endpoint,
+        model_id=args.model,
         concurrency=args.concurrency,
         enable_thinking=args.enable_thinking,
         temperature_override=args.temperature,
@@ -119,17 +133,37 @@ def cmd_run(args: argparse.Namespace) -> int:
         limit=args.limit,
         force=args.force,
         retry_failed=args.retry_failed,
+        pids_by_study=pids_by_study,
+        prompt_variant=args.prompt_variant,
+        json_object=args.json_object,
     )
     print(json.dumps(summaries, indent=2, ensure_ascii=False))
     return 0
 
 
 def cmd_score(args: argparse.Namespace) -> int:
-    studies = resolve_studies(args.study, args.all_studies)
+    from pathlib import Path
+
+    pids_by_study = load_target_pids_by_study(Path(args.pids_file)) if args.pids_file else None
+    if args.all_studies:
+        studies = list(STUDIES)
+    elif args.study:
+        studies = resolve_studies(args.study, False)
+    elif pids_by_study:
+        studies = [s for s in STUDIES if s in pids_by_study]
+    else:
+        raise SystemExit("Specify --study <name>, --all-studies, or --pids-file <manifest.json>")
+
     reports = []
     all_ratios: list[float] = []
     for study in studies:
-        rep = score_study_run(args.run, study, completed_only=args.completed_only)
+        tpids = set(pids_by_study[study]) if (pids_by_study and study in pids_by_study) else None
+        rep = score_study_run(
+            args.run,
+            study,
+            completed_only=args.completed_only,
+            target_pids=tpids,
+        )
         reports.append(rep)
         print(
             f"\n=== {study} (run={args.run}) ===\n"
@@ -182,6 +216,31 @@ def cmd_report(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_prepare_finetune(args: argparse.Namespace) -> int:
+    from pathlib import Path
+
+    manifest_out = Path(args.manifest_out) if args.manifest_out else None
+    out_dir = Path(args.out_dir) if args.out_dir else None
+    res = prepare_finetune_bundle(
+        manifest_out=manifest_out,
+        out_dir=out_dir,
+        seed=args.seed,
+        n_train=args.n_train,
+        n_val=args.n_val,
+        n_eval_per_study=args.n_eval,
+        count_tokens=not args.no_token_count,
+    )
+    m = res["manifest"]
+    print(f"Wrote split manifest: {res['manifest_path']}")
+    print(f"Train={m['train_n']} Val={m['val_n']} (zero-overlap pool={m['zero_overlap_pool_n']})")
+    for st, info in m["eval_studies"].items():
+        print(
+            f"  {st:26s} | sample={info['sample_n']} | "
+            f"cached_qwen_orig={info['cached_qwen_orig_n']} | pending={info['pending_qwen_orig_n']}"
+        )
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="python -m twin500_sd", description="Twin-2K-500 SD ratio replication")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -209,6 +268,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument("--study")
     p_run.add_argument("--all-studies", action="store_true")
     p_run.add_argument("--endpoint", default=DEFAULT_VLLM_ENDPOINT)
+    p_run.add_argument("--model", default=None)
+    p_run.add_argument("--pids-file", default=None)
+    p_run.add_argument("--prompt-variant", default="default", choices=["default", "ft_json_reminder"])
+    p_run.add_argument("--json-object", action="store_true")
     p_run.add_argument("--concurrency", type=int, default=4)
     p_run.add_argument("--enable-thinking", action="store_true")
     p_run.add_argument("--temperature", type=float, default=None)
@@ -223,6 +286,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_sc.add_argument("--study")
     p_sc.add_argument("--all-studies", action="store_true")
     p_sc.add_argument("--completed-only", action="store_true", help="Score only completed twin surveys in a frozen partial run")
+    p_sc.add_argument("--pids-file", default=None)
     p_sc.set_defaults(func=cmd_score)
 
     p_rep = sub.add_parser("report", help="Generate Figure 17 comparison CSVs and experiment metadata")
@@ -230,7 +294,50 @@ def build_parser() -> argparse.ArgumentParser:
     p_rep.add_argument("--out-dir", default=None)
     p_rep.set_defaults(func=cmd_report)
 
+    p_pft = sub.add_parser("prepare-finetune", help="Build zero-leakage train/val/eval splits and SFT JSONL datasets")
+    p_pft.add_argument("--manifest-out", default=None)
+    p_pft.add_argument("--out-dir", default=None)
+    p_pft.add_argument("--seed", type=int, default=42)
+    p_pft.add_argument("--n-train", type=int, default=64)
+    p_pft.add_argument("--n-val", type=int, default=8)
+    p_pft.add_argument("--n-eval", type=int, default=100)
+    p_pft.add_argument("--no-token-count", action="store_true")
+    p_pft.set_defaults(func=cmd_prepare_finetune)
+
+    p_ftr = sub.add_parser("finetune-report", help="Generate Mini Figure 17, variance decomposition, and bootstrap CIs")
+    p_ftr.add_argument("--orig-run", required=True)
+    p_ftr.add_argument("--ft-run", required=True)
+    p_ftr.add_argument("--ft-jsonfmt-run", default=None)
+    p_ftr.add_argument("--manifest", required=True)
+    p_ftr.add_argument("--out-dir", required=True)
+    p_ftr.add_argument("--adapter-alias", default="qwen3.5-9b-twin500-ft64")
+    p_ftr.add_argument("--n-boot", type=int, default=2000)
+    p_ftr.set_defaults(func=cmd_finetune_report)
+
     return p
+
+
+def cmd_finetune_report(args: argparse.Namespace) -> int:
+    from pathlib import Path
+
+    rep = generate_finetune_eval_report(
+        orig_run=args.orig_run,
+        ft_run=args.ft_run,
+        manifest_path=Path(args.manifest),
+        out_dir=Path(args.out_dir),
+        ft_jsonfmt_run=args.ft_jsonfmt_run,
+        adapter_alias=args.adapter_alias,
+        n_boot=args.n_boot,
+    )
+    print("Mini Figure 17 model summary:")
+    for r in rep["summary"]:
+        print(
+            f"  {r['model']:28s} | n={r['n_outcomes']:<2} | sd_ratio={r['sd_ratio_mean']:.4f} "
+            f"[{r['sd_ratio_ci95_low']:.4f},{r['sd_ratio_ci95_high']:.4f}] | "
+            f"within_sd={r['within_sd_ratio_mean']:.4f} | r={r['fisher_z_r_weighted']:.4f} | acc={r['accuracy_mean']:.4f}"
+        )
+    print(f"Wrote reports to: {rep['summary_csv']}")
+    return 0
 
 
 def main(argv: list[str] | None = None) -> int:

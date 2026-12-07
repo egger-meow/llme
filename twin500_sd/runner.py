@@ -88,6 +88,7 @@ async def _run_pid_grouped_async(
     limit: int | None,
     force: bool,
     retry_failed: bool,
+    response_format: dict[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
     served_model = str(model_info["id"])
     server_max_len = int(model_info.get("max_model_len") or 65536)
@@ -227,6 +228,7 @@ async def _run_pid_grouped_async(
                                         temperature=temperature,
                                         max_tokens=eff_max_tokens,
                                         enable_thinking=enable_thinking,
+                                        response_format=response_format,
                                     )
                                     content = resp["content"]
                                     finish = resp["finish_reason"]
@@ -354,10 +356,21 @@ async def _run_pid_grouped_async(
             conn.close()
 
 
+def load_target_pids_by_study(pids_file: Path) -> dict[str, list[str]]:
+    payload = json.loads(pids_file.read_text(encoding="utf-8"))
+    if "eval_studies" in payload:
+        return {
+            study: list(info["pids"])
+            for study, info in payload["eval_studies"].items()
+        }
+    return {str(k): list(v) for k, v in payload.items()}
+
+
 def run_studies(
     run_name: str,
     studies: list[str],
     endpoint: str = DEFAULT_VLLM_ENDPOINT,
+    model_id: str | None = None,
     concurrency: int = 3,
     enable_thinking: bool = False,
     temperature_override: float | None = None,
@@ -365,9 +378,12 @@ def run_studies(
     limit: int | None = None,
     force: bool = False,
     retry_failed: bool = False,
+    pids_by_study: dict[str, list[str]] | None = None,
+    prompt_variant: str = "default",
+    json_object: bool = False,
 ) -> list[dict[str, Any]]:
     api_key = load_api_key()
-    resolved_endpoint, model_info = discover_vllm_endpoint(endpoint, api_key=api_key)
+    resolved_endpoint, model_info = discover_vllm_endpoint(endpoint, api_key=api_key, model_id=model_id)
     print(
         f"Connected to vLLM: endpoint={resolved_endpoint} model={model_info['id']} max_model_len={model_info.get('max_model_len')}",
         flush=True,
@@ -375,10 +391,14 @@ def run_studies(
     personas = load_full_personas()
     bundles: list[tuple[str, StudyConfig, list[PromptRecord], list[int]]] = []
     for study in studies:
-        cfg, records = build_study_prompts(study, personas=personas)
+        cfg, records = build_study_prompts(study, personas=personas, prompt_variant=prompt_variant)
+        if pids_by_study and study in pids_by_study:
+            allowed = set(pids_by_study[study])
+            records = [r for r in records if r.pid in allowed]
         token_ests = count_chat_tokens(records, enable_thinking=enable_thinking)
         bundles.append((study, cfg, records, token_ests))
 
+    resp_fmt = {"type": "json_object"} if json_object else None
     return asyncio.run(
         _run_pid_grouped_async(
             run_name=run_name,
@@ -393,5 +413,6 @@ def run_studies(
             limit=limit,
             force=force,
             retry_failed=retry_failed,
+            response_format=resp_fmt,
         )
     )
