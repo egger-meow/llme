@@ -1,0 +1,7 @@
+model,accuracy,pearson_r,glass_delta_abs,sd_ratio
+GPT-4.1,0.748,0.197,0.353,0.634
+GPT-5,0.738,0.193,0.467,0.633
+DeepSeek-R1-0528,0.744,0.2,0.365,0.733
+Gemini 2.5 Flash,0.74,0.206,0.442,0.685
+Gemini 3 Pro,0.74,0.194,0.362,0.827
+Fine-tuned GPT-4.1,0.704,0.144,0.36,1.06

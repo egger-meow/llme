@@ -3,3 +3,5 @@
 /tools/hugagent/__pycache__/
 /llme/__pycache__/
 /tests/__pycache__/
+**/__pycache__/
+*.pyc
