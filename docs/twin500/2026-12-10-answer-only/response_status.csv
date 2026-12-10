@@ -1,0 +1,58 @@
+study,model,arm,status,count
+hiring_algorithms,Answer-only,AlgorithmicHiring,strict,50
+hiring_algorithms,Answer-only,HiringTeam,repaired,1
+hiring_algorithms,Answer-only,HiringTeam,strict,49
+hiring_algorithms,Base,AlgorithmicHiring,strict,50
+hiring_algorithms,Base,HiringTeam,strict,50
+hiring_algorithms,FT-64,AlgorithmicHiring,strict,50
+hiring_algorithms,FT-64,HiringTeam,strict,50
+preference_redistribution,Answer-only,1 - Male|1 - 18-29,strict,8
+preference_redistribution,Answer-only,1 - Male|2 - 30-49,strict,18
+preference_redistribution,Answer-only,1 - Male|3 - 50-64,strict,16
+preference_redistribution,Answer-only,1 - Male|4 - 65+,strict,8
+preference_redistribution,Answer-only,2 - Female|1 - 18-29,strict,6
+preference_redistribution,Answer-only,2 - Female|2 - 30-49,strict,14
+preference_redistribution,Answer-only,2 - Female|3 - 50-64,strict,20
+preference_redistribution,Answer-only,2 - Female|4 - 65+,strict,10
+preference_redistribution,Base,1 - Male|1 - 18-29,strict,8
+preference_redistribution,Base,1 - Male|2 - 30-49,strict,18
+preference_redistribution,Base,1 - Male|3 - 50-64,strict,16
+preference_redistribution,Base,1 - Male|4 - 65+,strict,8
+preference_redistribution,Base,2 - Female|1 - 18-29,strict,6
+preference_redistribution,Base,2 - Female|2 - 30-49,strict,14
+preference_redistribution,Base,2 - Female|3 - 50-64,strict,20
+preference_redistribution,Base,2 - Female|4 - 65+,strict,10
+preference_redistribution,FT-64,1 - Male|1 - 18-29,strict,8
+preference_redistribution,FT-64,1 - Male|2 - 30-49,strict,18
+preference_redistribution,FT-64,1 - Male|3 - 50-64,strict,16
+preference_redistribution,FT-64,1 - Male|4 - 65+,strict,8
+preference_redistribution,FT-64,2 - Female|1 - 18-29,strict,6
+preference_redistribution,FT-64,2 - Female|2 - 30-49,strict,14
+preference_redistribution,FT-64,2 - Female|3 - 50-64,strict,20
+preference_redistribution,FT-64,2 - Female|4 - 65+,strict,10
+privacy,Answer-only,Group=BT,strict,16
+privacy,Answer-only,Group=CT,strict,16
+privacy,Answer-only,Group=NANT,strict,17
+privacy,Answer-only,Group=PSA,strict,18
+privacy,Answer-only,Group=PSB,strict,15
+privacy,Answer-only,Group=UA,strict,18
+privacy,Base,Group=BT,strict,16
+privacy,Base,Group=CT,strict,16
+privacy,Base,Group=NANT,strict,17
+privacy,Base,Group=PSA,strict,18
+privacy,Base,Group=PSB,strict,15
+privacy,Base,Group=UA,strict,18
+privacy,FT-64,Group=BT,strict,16
+privacy,FT-64,Group=CT,strict,16
+privacy,FT-64,Group=NANT,strict,17
+privacy,FT-64,Group=PSA,strict,18
+privacy,FT-64,Group=PSB,strict,15
+privacy,FT-64,Group=UA,strict,18
+targeting_fairness,Answer-only,Segment=1,strict,43
+targeting_fairness,Answer-only,Segment=1,truncated,7
+targeting_fairness,Answer-only,Segment=2,strict,47
+targeting_fairness,Answer-only,Segment=2,truncated,3
+targeting_fairness,Base,Segment=1,strict,50
+targeting_fairness,Base,Segment=2,strict,50
+targeting_fairness,FT-64,Segment=1,strict,50
+targeting_fairness,FT-64,Segment=2,strict,50
