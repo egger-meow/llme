@@ -78,8 +78,8 @@ def _filter_strict_twin_csv(study: str, twin_csv: Path) -> list[str]:
         ppv_names = {"Q11_1", "Q138_1", "Q140_1", "Q142_1", "Q2_1", "Q2_1.1"}
         ppv_idxs = [i for i, h in enumerate(headers) if h in ppv_names]
         for row in rows[3:]:
-            n_ppv = sum(1 for i in ppv_idxs if i < len(row) and row[i].strip() != "")
-            if n_ppv == 1:
+            ppv = [row[i] for i in ppv_idxs if i < len(row) and row[i].strip()]
+            if len(ppv) == 1 and pd.to_numeric(pd.Series(ppv), errors="coerce").notna().all():
                 kept.append(row)
             else:
                 dropped.append(row[twin_idx])

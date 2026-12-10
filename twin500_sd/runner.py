@@ -88,6 +88,7 @@ async def _run_pid_grouped_async(
     limit: int | None,
     force: bool,
     retry_failed: bool,
+    seed: int = 42,
     response_format: dict[str, Any] | None = None,
 ) -> list[dict[str, Any]]:
     served_model = str(model_info["id"])
@@ -155,6 +156,7 @@ async def _run_pid_grouped_async(
                 "model_root": model_info.get("root"),
                 "server_max_model_len": server_max_len,
                 "temperature": temperature,
+                "seed": seed,
                 "requested_max_tokens": requested_max_tokens,
                 "include_reasoning": cfg.include_reasoning,
                 "enable_thinking": enable_thinking,
@@ -226,6 +228,7 @@ async def _run_pid_grouped_async(
                                         system_prompt=rec.system_prompt,
                                         user_prompt=rec.user_prompt,
                                         temperature=temperature,
+                                        seed=seed,
                                         max_tokens=eff_max_tokens,
                                         enable_thinking=enable_thinking,
                                         response_format=response_format,
@@ -381,6 +384,7 @@ def run_studies(
     pids_by_study: dict[str, list[str]] | None = None,
     prompt_variant: str = "default",
     json_object: bool = False,
+    seed: int = 42,
 ) -> list[dict[str, Any]]:
     api_key = load_api_key()
     resolved_endpoint, model_info = discover_vllm_endpoint(endpoint, api_key=api_key, model_id=model_id)
@@ -414,5 +418,6 @@ def run_studies(
             force=force,
             retry_failed=retry_failed,
             response_format=resp_fmt,
+            seed=seed,
         )
     )

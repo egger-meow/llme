@@ -129,6 +129,7 @@ def cmd_run(args: argparse.Namespace) -> int:
         concurrency=args.concurrency,
         enable_thinking=args.enable_thinking,
         temperature_override=args.temperature,
+        seed=args.seed,
         max_tokens_override=args.max_tokens,
         limit=args.limit,
         force=args.force,
@@ -274,6 +275,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument("--json-object", action="store_true")
     p_run.add_argument("--concurrency", type=int, default=4)
     p_run.add_argument("--enable-thinking", action="store_true")
+    p_run.add_argument("--seed", type=int, default=42)
     p_run.add_argument("--temperature", type=float, default=None)
     p_run.add_argument("--max-tokens", type=int, default=None)
     p_run.add_argument("--limit", type=int, default=None)
