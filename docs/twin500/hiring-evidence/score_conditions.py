@@ -18,11 +18,13 @@ def summarize(truth, predictions, groups):
         mask = groups == g
         arrays[:, mask] -= arrays[:, mask].mean(axis=1, keepdims=True)
     norms = np.sqrt((arrays**2).sum(axis=1))
-    corr = (arrays[:1]*arrays[1:]).sum(axis=1) / (norms[:1]*norms[1:])
+    scale = norms[:1]*norms[1:]
+    corr = np.divide((arrays[:1]*arrays[1:]).sum(axis=1), scale,
+                     out=np.full_like(scale, np.nan), where=scale>0)
     return corr
 
 
-def main():
+def load_results():
     folder = RUNS_DIR / "hiring-evidence"
     raw = pd.read_csv(UPSTREAM_DIR / ".dat/hiring_algorithms/raw_data/response.csv", skiprows=[1,2])
     raw.index = raw.TWIN_ID.map(normalize_pid)
@@ -52,6 +54,11 @@ def main():
     assert np.isin(ratings, range(1,8)).all()
     pred = np.stack([np.stack([valid[pid,arm] for pid in ids]) for arm in ARMS[:3]] + [ratings[:,:16]])
     truth = ratings[:,16:]
+    return ids, truth, pred, group, manifest
+
+
+def main():
+    ids, truth, pred, group, manifest = load_results()
     correlations = summarize(truth, pred, group)
     items = [f"job{j}_item{i}" for j in (3,4) for i in range(1,9)]
     pd.DataFrame(correlations.T, index=items, columns=ARMS).to_csv(Path(__file__).with_name("conditions_by_item.csv"))

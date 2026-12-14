@@ -3,6 +3,7 @@ import argparse
 import asyncio
 import csv
 import sqlite3
+import time
 
 import httpx
 from pathlib import Path
@@ -56,7 +57,7 @@ def assignments():
                 assert digest == record.input_sha256
             yield record, name, source, digest, prompt
 
-async def main(infer):
+async def main(infer, concurrency=1):
     folder = REF_DIR / "runs/hiring-evidence"
     folder.mkdir(exist_ok=True)
     model = "qwen3.5-9b-twin500-ft64-answer-only"
@@ -72,6 +73,16 @@ async def main(infer):
         writer.writerow(["pid", "condition", "source_pid", "input_sha256"])
         count = 0
         async with httpx.AsyncClient(timeout=1800) as client:
+            async def request(record, arm, digest, prompt):
+                reply = await async_chat_completion(client, DEFAULT_VLLM_ENDPOINT, key, model,
+                                                   record.system_prompt, prompt, temperature=0.,
+                                                   max_tokens=16384, enable_thinking=False, seed=42)
+                db.execute("INSERT INTO replies VALUES (?,?,?,?,?)",
+                           (record.pid, arm, digest, reply["content"], reply["finish_reason"]))
+                db.commit()
+                print(f"{time.time():.2f} {arm} {reply['finish_reason']}")
+
+            pending = []
             for record, arm, source, digest, prompt in assignments():
                 writer.writerow([record.pid, arm, source, digest])
                 count += 1
@@ -82,12 +93,11 @@ async def main(infer):
                     if saved[0] != digest:
                         raise ValueError("Prompt changed since previous run")
                     continue
-                reply = await async_chat_completion(client, DEFAULT_VLLM_ENDPOINT, key, model,
-                                                   record.system_prompt, prompt, temperature=0.,
-                                                   max_tokens=16384, enable_thinking=False, seed=42)
-                db.execute("INSERT INTO replies VALUES (?,?,?,?,?)",
-                           (record.pid, arm, digest, reply["content"], reply["finish_reason"]))
-                db.commit()
+                pending.append(asyncio.create_task(request(record, arm, digest, prompt)))
+                if len(pending) == concurrency:
+                    await asyncio.gather(*pending)
+                    pending.clear()
+            await asyncio.gather(*pending)
     tmp.replace(folder / "conditions.csv")
     print(f"{count} verified prompt assignments")
 
@@ -103,4 +113,6 @@ def make_prompt(original, separator, history):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--infer", action="store_true")
-    asyncio.run(main(parser.parse_args().infer))
+    parser.add_argument("--concurrency", type=int, choices=(1, 2, 3), default=1)
+    args = parser.parse_args()
+    asyncio.run(main(args.infer, args.concurrency))

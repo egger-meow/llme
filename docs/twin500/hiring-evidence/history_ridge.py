@@ -1,10 +1,10 @@
 """Fivefold held-person ridge and same-person carry-forward on 16 hiring ratings."""
-import json
+from profiles import load_profiles
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow.parquet as pq
+
 ROOT = Path(__file__).resolve().parents[3]
 REF = ROOT / "ref/twin500_sd"
 raw = pd.read_csv(next(REF.glob("upstream/*/.dat/hiring_algorithms/raw_data/response.csv")), skiprows=[1, 2])
@@ -17,38 +17,7 @@ scores = np.column_stack([
 ]).astype(float)
 assert np.isfinite(scores).all()
 targets = scores[:, 16:]
-profiles = {}
-wanted = set(raw.TWIN_ID.astype(int))
-for path in sorted(REF.glob("datasets/*/full_persona/chunks/*.parquet")):
-    for batch in pq.ParquetFile(path).iter_batches(batch_size=32, columns=["pid", "persona_json"]):
-        for row in batch.to_pylist():
-            pid = int(row["pid"])
-            if pid not in wanted:
-                continue
-            assert pid not in profiles
-            demo, full = {}, {}
-            for block in json.loads(row["persona_json"]):
-                for question in block.get("Questions", []):
-                    ans = question.get("Answers") or {}
-                    val = ans.get("SelectedByPosition", ans.get("Values", ans.get("Text")))
-                    if val is None:
-                        continue
-                    for i, v in enumerate(val if isinstance(val, list) else [val]):
-                        key = str((block.get("BlockName"), question["QuestionID"], question.get("QuestionText"), i))
-                        try:
-                            feature = float(v)
-                            if not np.isfinite(feature):
-                                continue
-                        except (TypeError, ValueError):
-                            feature = str(v)
-                        if question.get("QuestionType") == "MC":
-                            feature = str(v)
-                        full[key] = feature
-                        if block.get("BlockName") == "Demographics":
-                            demo[key] = feature
-            profiles[pid] = demo, full
-
-assert set(profiles) == wanted
+profiles = load_profiles(REF, set(raw.TWIN_ID.astype(int)))
 predictions = {"carry_forward": scores[:, :16]}
 for index, name in enumerate(["demographics", "full_history"]):
     rows = [profiles[int(pid)][index] for pid in raw.TWIN_ID]
