@@ -1,0 +1,80 @@
+{
+  "T3a_no_profile_single_curator": {
+    "ft64_answer_only": {
+      "prompt_tokens": 734,
+      "completion_tokens": 57,
+      "elapsed_sec": 256.74,
+      "output": "```json\n{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [7, 7, 7, 7, 7, 7, 7, 7],"
+    },
+    "base": {
+      "prompt_tokens": 734,
+      "completion_tokens": 54,
+      "elapsed_sec": 184.09,
+      "output": "{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 6, 6, 6, 6, 6, 6],"
+    }
+  },
+  "T3b_no_profile_single_mechanic": {
+    "ft64_answer_only": {
+      "prompt_tokens": 723,
+      "completion_tokens": 57,
+      "elapsed_sec": 154.75,
+      "output": "```json\n{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [7, 7, 7, 7, 7, 7, 7, 7],"
+    },
+    "base": {
+      "prompt_tokens": 723,
+      "completion_tokens": 54,
+      "elapsed_sec": 148.06,
+      "output": "{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 5, 5, 5, 5, 5, 4],"
+    }
+  },
+  "T5a_art_prof_twin500_matrix": {
+    "ft64_answer_only": {
+      "prompt_tokens": 1319,
+      "completion_tokens": 162,
+      "elapsed_sec": 393.22,
+      "output": "```json\n{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [7, 7, 7, 7, 7, 7, 7, 7],\n            \"SelectedText\": [\"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\"]\n        }\n    },\n    \"Q2\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [1, 1, 1, 1, 1, 1, 1, 1],"
+    },
+    "base": {
+      "prompt_tokens": 1319,
+      "completion_tokens": 159,
+      "elapsed_sec": 369.87,
+      "output": "{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [7, 7, 6, 6, 5, 5, 6, 4],\n            \"SelectedText\": [\"Strongly agree\", \"Strongly agree\", \"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\", \"Agree\", \"Neither agree nor disagree\"]\n        }\n    },\n    \"Q2\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [1, 1, 2, 2, 2, 2, 2, 1],"
+    }
+  },
+  "T5b_art_prof_expanded_8slots": {
+    "ft64_answer_only": {
+      "prompt_tokens": 1399,
+      "completion_tokens": 162,
+      "elapsed_sec": 400.57,
+      "output": "```json\n{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [7, 7, 7, 7, 7, 7, 7, 7],\n            \"SelectedText\": [\"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\"]\n        }\n    },\n    \"Q2\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [1, 1, 1, 1, 1, 1, 1, 1],"
+    }
+  },
+  "T5c_art_prof_keyed_statements": {
+    "ft64_answer_only": {
+      "prompt_tokens": 1306,
+      "completion_tokens": 158,
+      "elapsed_sec": 261.26,
+      "output": "{\n  \"Museum_Curator\": {\"1_apply\": 7, \"2_hired\": 7, \"3_clear_comm\": 7, \"4_fair_unbiased\": 7, \"5_timely_pace\": 7, \"6_clear_expectations\": 7, \"7_identify_top\": 7, \"8_social_interaction\": 7},\n  \"Motorcycle_Mechanic\": {\"1_apply\": 1, \"2_hired\": 1, \"3_clear_comm\": 1, \"4_fair_unbiased\": 1, \"5_timely_pace\": 1, \"6_clear_expectations\": 1, \"7_identify_top\": 1, \"8_social_interaction\": 1}\n}"
+    },
+    "base": {
+      "prompt_tokens": 1306,
+      "completion_tokens": 158,
+      "elapsed_sec": 376.8,
+      "output": "{\n  \"Museum_Curator\": {\"1_apply\": 7, \"2_hired\": 7, \"3_clear_comm\": 6, \"4_fair_unbiased\": 6, \"5_timely_pace\": 5, \"6_clear_expectations\": 6, \"7_identify_top\": 6, \"8_social_interaction\": 5},\n  \"Motorcycle_Mechanic\": {\"1_apply\": 1, \"2_hired\": 1, \"3_clear_comm\": 2, \"4_fair_unbiased\": 2, \"5_timely_pace\": 2, \"6_clear_expectations\": 2, \"7_identify_top\": 2, \"8_social_interaction\": 2}\n}"
+    }
+  },
+  "T2_no_profile_all_4_jobs": {
+    "ft64_answer_only": {
+      "prompt_tokens": 2337,
+      "completion_tokens": 348,
+      "elapsed_sec": 943.7,
+      "output": "```json\n{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 6, 6, 6, 6, 6, 6],\n            \"SelectedText\": [\"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\"]\n        }\n    },\n    \"Q2\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 6, 6, 6, 6, 6, 6],\n            \"SelectedText\": [\"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\"]\n        }\n    },\n    \"Q3\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 6, 6, 6, 6, 6, 6],\n            \"SelectedText\": [\"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\"]\n        }\n    },\n    \"Q4\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 6, 6, 6, 6, 6, 6],"
+    },
+    "base": {
+      "prompt_tokens": 2337,
+      "completion_tokens": 360,
+      "elapsed_sec": 1012.59,
+      "output": "{\n    \"Q1\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 6, 6, 6, 6, 6, 6],\n            \"SelectedText\": [\"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\", \"Agree\"]\n        }\n    },\n    \"Q2\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [5, 5, 5, 5, 5, 5, 5, 5],\n            \"SelectedText\": [\"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\", \"Somewhat agree\"]\n        }\n    },\n    \"Q3\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [7, 7, 7, 7, 7, 7, 7, 7],\n            \"SelectedText\": [\"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\", \"Strongly agree\"]\n        }\n    },\n    \"Q4\": {\n        \"Question Type\": \"Matrix\",\n        \"Answers\": {\n            \"SelectedByPosition\": [6, 6, 6, 6, 6, 6, 6, 6"
+    }
+  }
+}
