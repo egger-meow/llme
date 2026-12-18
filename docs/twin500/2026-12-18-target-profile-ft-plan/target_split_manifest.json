@@ -1,0 +1,4960 @@
+{
+  "seed": 42,
+  "source_manifest": "docs/twin500/2026-12-07-finetune/split_manifest.json",
+  "train_64_target_pids": [
+    "4",
+    "9",
+    "12",
+    "79",
+    "86",
+    "98",
+    "112",
+    "121",
+    "150",
+    "159",
+    "164",
+    "176",
+    "186",
+    "210",
+    "213",
+    "228",
+    "254",
+    "297",
+    "310",
+    "360",
+    "402",
+    "419",
+    "449",
+    "515",
+    "525",
+    "575",
+    "576",
+    "579",
+    "581",
+    "609",
+    "616",
+    "627",
+    "635",
+    "659",
+    "693",
+    "699",
+    "728",
+    "774",
+    "786",
+    "788",
+    "791",
+    "856",
+    "932",
+    "936",
+    "957",
+    "995",
+    "1007",
+    "1069",
+    "1091",
+    "1107",
+    "1142",
+    "1317",
+    "1363",
+    "1412",
+    "1453",
+    "1480",
+    "1500",
+    "1504",
+    "1664",
+    "1748",
+    "1861",
+    "1904",
+    "1960",
+    "2047"
+  ],
+  "unseen_64_stratified_pids": [
+    "3",
+    "28",
+    "30",
+    "51",
+    "84",
+    "91",
+    "106",
+    "129",
+    "142",
+    "160",
+    "179",
+    "182",
+    "203",
+    "218",
+    "284",
+    "287",
+    "291",
+    "300",
+    "312",
+    "328",
+    "385",
+    "427",
+    "435",
+    "451",
+    "522",
+    "622",
+    "625",
+    "642",
+    "710",
+    "789",
+    "795",
+    "877",
+    "955",
+    "973",
+    "1002",
+    "1012",
+    "1020",
+    "1077",
+    "1104",
+    "1113",
+    "1146",
+    "1230",
+    "1238",
+    "1303",
+    "1314",
+    "1336",
+    "1359",
+    "1368",
+    "1371",
+    "1381",
+    "1392",
+    "1402",
+    "1426",
+    "1516",
+    "1550",
+    "1579",
+    "1677",
+    "1680",
+    "1833",
+    "1842",
+    "1864",
+    "1927",
+    "2007",
+    "2028"
+  ],
+  "unseen_294_eval_pids": [
+    "1",
+    "3",
+    "5",
+    "14",
+    "17",
+    "23",
+    "28",
+    "30",
+    "34",
+    "39",
+    "41",
+    "45",
+    "51",
+    "54",
+    "56",
+    "61",
+    "64",
+    "65",
+    "73",
+    "81",
+    "84",
+    "88",
+    "91",
+    "93",
+    "95",
+    "101",
+    "105",
+    "106",
+    "113",
+    "117",
+    "129",
+    "132",
+    "136",
+    "137",
+    "138",
+    "142",
+    "147",
+    "151",
+    "152",
+    "157",
+    "160",
+    "166",
+    "177",
+    "178",
+    "179",
+    "182",
+    "192",
+    "197",
+    "199",
+    "203",
+    "205",
+    "206",
+    "208",
+    "218",
+    "224",
+    "230",
+    "235",
+    "236",
+    "256",
+    "262",
+    "263",
+    "268",
+    "270",
+    "271",
+    "272",
+    "283",
+    "284",
+    "286",
+    "287",
+    "288",
+    "291",
+    "292",
+    "300",
+    "301",
+    "303",
+    "305",
+    "312",
+    "313",
+    "314",
+    "324",
+    "328",
+    "334",
+    "337",
+    "349",
+    "354",
+    "359",
+    "371",
+    "385",
+    "404",
+    "409",
+    "413",
+    "417",
+    "427",
+    "435",
+    "451",
+    "454",
+    "456",
+    "460",
+    "468",
+    "477",
+    "495",
+    "499",
+    "522",
+    "527",
+    "536",
+    "544",
+    "551",
+    "555",
+    "556",
+    "564",
+    "573",
+    "586",
+    "588",
+    "591",
+    "612",
+    "614",
+    "622",
+    "625",
+    "628",
+    "632",
+    "641",
+    "642",
+    "647",
+    "654",
+    "684",
+    "700",
+    "705",
+    "710",
+    "712",
+    "713",
+    "740",
+    "754",
+    "756",
+    "758",
+    "789",
+    "795",
+    "796",
+    "799",
+    "818",
+    "819",
+    "825",
+    "831",
+    "837",
+    "860",
+    "861",
+    "865",
+    "873",
+    "877",
+    "879",
+    "883",
+    "887",
+    "888",
+    "892",
+    "896",
+    "899",
+    "913",
+    "923",
+    "926",
+    "952",
+    "954",
+    "955",
+    "973",
+    "1002",
+    "1006",
+    "1009",
+    "1012",
+    "1020",
+    "1021",
+    "1029",
+    "1034",
+    "1038",
+    "1049",
+    "1056",
+    "1057",
+    "1059",
+    "1077",
+    "1104",
+    "1113",
+    "1117",
+    "1118",
+    "1133",
+    "1138",
+    "1141",
+    "1144",
+    "1146",
+    "1150",
+    "1151",
+    "1158",
+    "1162",
+    "1163",
+    "1165",
+    "1167",
+    "1171",
+    "1173",
+    "1182",
+    "1200",
+    "1216",
+    "1230",
+    "1233",
+    "1235",
+    "1238",
+    "1259",
+    "1267",
+    "1271",
+    "1277",
+    "1278",
+    "1284",
+    "1303",
+    "1304",
+    "1314",
+    "1326",
+    "1330",
+    "1336",
+    "1342",
+    "1344",
+    "1345",
+    "1349",
+    "1350",
+    "1352",
+    "1359",
+    "1362",
+    "1368",
+    "1371",
+    "1381",
+    "1384",
+    "1388",
+    "1389",
+    "1392",
+    "1393",
+    "1394",
+    "1397",
+    "1402",
+    "1426",
+    "1428",
+    "1456",
+    "1460",
+    "1467",
+    "1484",
+    "1493",
+    "1499",
+    "1503",
+    "1516",
+    "1529",
+    "1531",
+    "1532",
+    "1550",
+    "1565",
+    "1575",
+    "1576",
+    "1579",
+    "1584",
+    "1589",
+    "1599",
+    "1601",
+    "1628",
+    "1640",
+    "1677",
+    "1680",
+    "1681",
+    "1682",
+    "1686",
+    "1700",
+    "1713",
+    "1737",
+    "1744",
+    "1788",
+    "1798",
+    "1819",
+    "1821",
+    "1829",
+    "1830",
+    "1833",
+    "1836",
+    "1837",
+    "1842",
+    "1843",
+    "1850",
+    "1864",
+    "1875",
+    "1886",
+    "1893",
+    "1894",
+    "1909",
+    "1927",
+    "1929",
+    "1991",
+    "2007",
+    "2019",
+    "2023",
+    "2028",
+    "2029",
+    "2030",
+    "2034",
+    "2058"
+  ],
+  "eval_358_pids": [
+    "1",
+    "3",
+    "4",
+    "5",
+    "9",
+    "12",
+    "14",
+    "17",
+    "23",
+    "28",
+    "30",
+    "34",
+    "39",
+    "41",
+    "45",
+    "51",
+    "54",
+    "56",
+    "61",
+    "64",
+    "65",
+    "73",
+    "79",
+    "81",
+    "84",
+    "86",
+    "88",
+    "91",
+    "93",
+    "95",
+    "98",
+    "101",
+    "105",
+    "106",
+    "112",
+    "113",
+    "117",
+    "121",
+    "129",
+    "132",
+    "136",
+    "137",
+    "138",
+    "142",
+    "147",
+    "150",
+    "151",
+    "152",
+    "157",
+    "159",
+    "160",
+    "164",
+    "166",
+    "176",
+    "177",
+    "178",
+    "179",
+    "182",
+    "186",
+    "192",
+    "197",
+    "199",
+    "203",
+    "205",
+    "206",
+    "208",
+    "210",
+    "213",
+    "218",
+    "224",
+    "228",
+    "230",
+    "235",
+    "236",
+    "254",
+    "256",
+    "262",
+    "263",
+    "268",
+    "270",
+    "271",
+    "272",
+    "283",
+    "284",
+    "286",
+    "287",
+    "288",
+    "291",
+    "292",
+    "297",
+    "300",
+    "301",
+    "303",
+    "305",
+    "310",
+    "312",
+    "313",
+    "314",
+    "324",
+    "328",
+    "334",
+    "337",
+    "349",
+    "354",
+    "359",
+    "360",
+    "371",
+    "385",
+    "402",
+    "404",
+    "409",
+    "413",
+    "417",
+    "419",
+    "427",
+    "435",
+    "449",
+    "451",
+    "454",
+    "456",
+    "460",
+    "468",
+    "477",
+    "495",
+    "499",
+    "515",
+    "522",
+    "525",
+    "527",
+    "536",
+    "544",
+    "551",
+    "555",
+    "556",
+    "564",
+    "573",
+    "575",
+    "576",
+    "579",
+    "581",
+    "586",
+    "588",
+    "591",
+    "609",
+    "612",
+    "614",
+    "616",
+    "622",
+    "625",
+    "627",
+    "628",
+    "632",
+    "635",
+    "641",
+    "642",
+    "647",
+    "654",
+    "659",
+    "684",
+    "693",
+    "699",
+    "700",
+    "705",
+    "710",
+    "712",
+    "713",
+    "728",
+    "740",
+    "754",
+    "756",
+    "758",
+    "774",
+    "786",
+    "788",
+    "789",
+    "791",
+    "795",
+    "796",
+    "799",
+    "818",
+    "819",
+    "825",
+    "831",
+    "837",
+    "856",
+    "860",
+    "861",
+    "865",
+    "873",
+    "877",
+    "879",
+    "883",
+    "887",
+    "888",
+    "892",
+    "896",
+    "899",
+    "913",
+    "923",
+    "926",
+    "932",
+    "936",
+    "952",
+    "954",
+    "955",
+    "957",
+    "973",
+    "995",
+    "1002",
+    "1006",
+    "1007",
+    "1009",
+    "1012",
+    "1020",
+    "1021",
+    "1029",
+    "1034",
+    "1038",
+    "1049",
+    "1056",
+    "1057",
+    "1059",
+    "1069",
+    "1077",
+    "1091",
+    "1104",
+    "1107",
+    "1113",
+    "1117",
+    "1118",
+    "1133",
+    "1138",
+    "1141",
+    "1142",
+    "1144",
+    "1146",
+    "1150",
+    "1151",
+    "1158",
+    "1162",
+    "1163",
+    "1165",
+    "1167",
+    "1171",
+    "1173",
+    "1182",
+    "1200",
+    "1216",
+    "1230",
+    "1233",
+    "1235",
+    "1238",
+    "1259",
+    "1267",
+    "1271",
+    "1277",
+    "1278",
+    "1284",
+    "1303",
+    "1304",
+    "1314",
+    "1317",
+    "1326",
+    "1330",
+    "1336",
+    "1342",
+    "1344",
+    "1345",
+    "1349",
+    "1350",
+    "1352",
+    "1359",
+    "1362",
+    "1363",
+    "1368",
+    "1371",
+    "1381",
+    "1384",
+    "1388",
+    "1389",
+    "1392",
+    "1393",
+    "1394",
+    "1397",
+    "1402",
+    "1412",
+    "1426",
+    "1428",
+    "1453",
+    "1456",
+    "1460",
+    "1467",
+    "1480",
+    "1484",
+    "1493",
+    "1499",
+    "1500",
+    "1503",
+    "1504",
+    "1516",
+    "1529",
+    "1531",
+    "1532",
+    "1550",
+    "1565",
+    "1575",
+    "1576",
+    "1579",
+    "1584",
+    "1589",
+    "1599",
+    "1601",
+    "1628",
+    "1640",
+    "1664",
+    "1677",
+    "1680",
+    "1681",
+    "1682",
+    "1686",
+    "1700",
+    "1713",
+    "1737",
+    "1744",
+    "1748",
+    "1788",
+    "1798",
+    "1819",
+    "1821",
+    "1829",
+    "1830",
+    "1833",
+    "1836",
+    "1837",
+    "1842",
+    "1843",
+    "1850",
+    "1861",
+    "1864",
+    "1875",
+    "1886",
+    "1893",
+    "1894",
+    "1904",
+    "1909",
+    "1927",
+    "1929",
+    "1960",
+    "1991",
+    "2007",
+    "2019",
+    "2023",
+    "2028",
+    "2029",
+    "2030",
+    "2034",
+    "2047",
+    "2058"
+  ],
+  "per_study_seen_summary": {
+    "targeting_fairness": {
+      "total_n": 100,
+      "seen_n": 20,
+      "unseen_n": 80,
+      "arm_breakdown": {
+        "Segment=1": {
+          "total_n": 50,
+          "seen_n": 11,
+          "unseen_n": 39
+        },
+        "Segment=2": {
+          "total_n": 50,
+          "seen_n": 9,
+          "unseen_n": 41
+        }
+      }
+    },
+    "hiring_algorithms": {
+      "total_n": 100,
+      "seen_n": 18,
+      "unseen_n": 82,
+      "arm_breakdown": {
+        "AlgorithmicHiring": {
+          "total_n": 50,
+          "seen_n": 8,
+          "unseen_n": 42
+        },
+        "HiringTeam": {
+          "total_n": 50,
+          "seen_n": 10,
+          "unseen_n": 40
+        }
+      }
+    },
+    "privacy": {
+      "total_n": 100,
+      "seen_n": 17,
+      "unseen_n": 83,
+      "arm_breakdown": {
+        "Group=BT": {
+          "total_n": 16,
+          "seen_n": 3,
+          "unseen_n": 13
+        },
+        "Group=CT": {
+          "total_n": 16,
+          "seen_n": 2,
+          "unseen_n": 14
+        },
+        "Group=NANT": {
+          "total_n": 17,
+          "seen_n": 3,
+          "unseen_n": 14
+        },
+        "Group=PSA": {
+          "total_n": 18,
+          "seen_n": 3,
+          "unseen_n": 15
+        },
+        "Group=PSB": {
+          "total_n": 15,
+          "seen_n": 3,
+          "unseen_n": 12
+        },
+        "Group=UA": {
+          "total_n": 18,
+          "seen_n": 3,
+          "unseen_n": 15
+        }
+      }
+    },
+    "preference_redistribution": {
+      "total_n": 100,
+      "seen_n": 19,
+      "unseen_n": 81,
+      "arm_breakdown": {
+        "1 - Male|1 - 18-29": {
+          "total_n": 8,
+          "seen_n": 1,
+          "unseen_n": 7
+        },
+        "1 - Male|2 - 30-49": {
+          "total_n": 18,
+          "seen_n": 3,
+          "unseen_n": 15
+        },
+        "1 - Male|3 - 50-64": {
+          "total_n": 16,
+          "seen_n": 3,
+          "unseen_n": 13
+        },
+        "1 - Male|4 - 65+": {
+          "total_n": 8,
+          "seen_n": 1,
+          "unseen_n": 7
+        },
+        "2 - Female|1 - 18-29": {
+          "total_n": 6,
+          "seen_n": 2,
+          "unseen_n": 4
+        },
+        "2 - Female|2 - 30-49": {
+          "total_n": 14,
+          "seen_n": 2,
+          "unseen_n": 12
+        },
+        "2 - Female|3 - 50-64": {
+          "total_n": 20,
+          "seen_n": 4,
+          "unseen_n": 16
+        },
+        "2 - Female|4 - 65+": {
+          "total_n": 10,
+          "seen_n": 3,
+          "unseen_n": 7
+        }
+      }
+    }
+  },
+  "pid_metadata": {
+    "1": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "3": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "4": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "5": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "9": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "12": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "14": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "17": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "23": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "28": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "30": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "34": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "39": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "41": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "45": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "51": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "54": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "56": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "61": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "64": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "65": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "73": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "79": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "81": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "84": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "86": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "88": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "91": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "93": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "95": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "98": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "101": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "105": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "106": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "112": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "113": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "117": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "121": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "129": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "132": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "136": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "137": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "138": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "142": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "147": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "150": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "151": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "152": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "157": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "159": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "160": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "164": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "166": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "176": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "177": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "178": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "179": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "182": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "186": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "192": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "197": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "199": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "203": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "205": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "206": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "208": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "210": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "213": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "218": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "224": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "228": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "230": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "235": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "236": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "254": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "256": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "262": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "263": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "268": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "270": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "privacy": "Group=UA"
+      }
+    },
+    "271": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "272": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "283": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "284": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "286": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "287": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "288": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "291": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring",
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "292": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "297": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "300": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "301": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "303": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "305": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "310": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "312": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "313": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "314": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "324": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring",
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "328": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "334": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "337": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "349": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "354": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "359": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "360": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "371": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "385": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "402": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "404": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "409": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "413": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "417": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "419": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "427": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT",
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "435": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "449": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "451": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "454": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "456": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "460": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "468": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "477": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam",
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "495": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "499": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "privacy": "Group=BT"
+      }
+    },
+    "515": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "522": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "525": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "527": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "536": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "544": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "551": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "555": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "556": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "564": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "573": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "575": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "576": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "579": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring",
+        "preference_redistribution": "2 - Female|1 - 18-29"
+      }
+    },
+    "581": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "586": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "588": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "591": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam",
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "609": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "612": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "614": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "616": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "622": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "625": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "627": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "628": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "632": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "635": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "641": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "642": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "647": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "654": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "659": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "684": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "693": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "privacy": "Group=PSB"
+      }
+    },
+    "699": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "700": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "705": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "710": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "712": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "713": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "privacy",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "privacy": "Group=PSA",
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "728": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "740": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "754": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "756": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "privacy": "Group=PSA"
+      }
+    },
+    "758": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "774": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "786": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "788": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "789": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "791": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "795": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|1 - 18-29"
+      }
+    },
+    "796": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "799": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "818": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring",
+        "privacy": "Group=NANT"
+      }
+    },
+    "819": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "825": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "831": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "837": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "856": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "860": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "861": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "865": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "873": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "877": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "879": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "883": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "887": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "888": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "892": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "896": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "899": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "913": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "923": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "926": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "932": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|1 - 18-29"
+      }
+    },
+    "936": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "952": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "954": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "955": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "957": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "973": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "995": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1002": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1006": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "1007": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "1009": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1012": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1020": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "privacy",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT",
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "1021": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1029": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1034": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "1038": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "1049": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1056": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1057": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1059": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam",
+        "privacy": "Group=BT"
+      }
+    },
+    "1069": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "1077": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1091": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1104": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1107": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1113": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "hiring_algorithms",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam",
+        "privacy": "Group=NANT"
+      }
+    },
+    "1117": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1118": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "1133": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "1138": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1141": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1142": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "hiring_algorithms",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam",
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "1144": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1146": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1150": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1151": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "1158": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1162": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1163": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1165": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1167": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1171": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1173": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1182": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1200": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1216": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "privacy": "Group=PSA"
+      }
+    },
+    "1230": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1233": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1235": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1238": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "1259": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "1267": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1271": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "1277": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1278": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "1284": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1303": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1304": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1314": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA",
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1317": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1326": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "1330": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "1336": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1342": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1344": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "1345": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1349": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "1350": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1352": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "1359": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1362": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1363": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "1368": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1371": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1381": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "preference_redistribution": "2 - Female|1 - 18-29"
+      }
+    },
+    "1384": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "1388": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1389": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1392": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1393": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1394": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1397": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1402": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "1412": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|2 - 30-49"
+      }
+    },
+    "1426": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1428": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1453": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "1456": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1460": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1467": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "1480": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1484": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1493": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1499": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1500": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1503": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1504": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "targeting_fairness",
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1516": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1529": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1531": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "1532": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1550": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1565": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1575": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|1 - 18-29"
+      }
+    },
+    "1576": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1579": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "targeting_fairness",
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1584": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1589": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1599": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1601": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam",
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "1628": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "1640": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1664": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "1677": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "targeting_fairness",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2",
+        "privacy": "Group=PSA"
+      }
+    },
+    "1680": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "1681": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1682": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "1686": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1700": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "1713": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "1737": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "1744": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "1748": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "1788": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "1798": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "1819": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1821": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1829": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA",
+        "preference_redistribution": "2 - Female|1 - 18-29"
+      }
+    },
+    "1830": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSB"
+      }
+    },
+    "1833": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1836": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "1837": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "1842": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1843": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "1850": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=CT"
+      }
+    },
+    "1861": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=PSA"
+      }
+    },
+    "1864": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|4 - 65+"
+      }
+    },
+    "1875": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1"
+      }
+    },
+    "1886": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=NANT"
+      }
+    },
+    "1893": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1894": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "1904": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|2 - 30-49"
+      }
+    },
+    "1909": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "1927": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring"
+      }
+    },
+    "1929": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness",
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=1",
+        "preference_redistribution": "2 - Female|4 - 65+"
+      }
+    },
+    "1960": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "preference_redistribution",
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "1 - Male|3 - 50-64"
+      }
+    },
+    "1991": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|1 - 18-29"
+      }
+    },
+    "2007": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms",
+        "privacy"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "AlgorithmicHiring",
+        "privacy": "Group=BT"
+      }
+    },
+    "2019": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "preference_redistribution"
+      ],
+      "arms_by_study": {
+        "preference_redistribution": "2 - Female|3 - 50-64"
+      }
+    },
+    "2023": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "2028": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": true,
+      "primary_sample_study": "privacy",
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "2029": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "targeting_fairness"
+      ],
+      "arms_by_study": {
+        "targeting_fairness": "Segment=2"
+      }
+    },
+    "2030": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=BT"
+      }
+    },
+    "2034": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "privacy"
+      ],
+      "arms_by_study": {
+        "privacy": "Group=UA"
+      }
+    },
+    "2047": {
+      "in_train_64_target": true,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": "hiring_algorithms",
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    },
+    "2058": {
+      "in_train_64_target": false,
+      "in_unseen_64_stratified": false,
+      "primary_sample_study": null,
+      "eval_studies": [
+        "hiring_algorithms"
+      ],
+      "arms_by_study": {
+        "hiring_algorithms": "HiringTeam"
+      }
+    }
+  },
+  "datasets": {
+    "train_64_target_full_compact": {
+      "path": "ref/twin500_sd/finetune/train_64_target_full_compact.jsonl",
+      "rows": 64,
+      "sha256": "841f0b80fbbe5e3c0bdd99a3914417633de43fc5e72c6bcda86ff14d5e790d08",
+      "seq_tokens_min": 67378,
+      "seq_tokens_mean": 67757.3,
+      "seq_tokens_max": 68702,
+      "completion_tokens_min": 34315,
+      "completion_tokens_mean": 34548.6,
+      "completion_tokens_max": 35201
+    },
+    "eval_358_full_compact": {
+      "path": "ref/twin500_sd/finetune/eval_358_full_compact.jsonl",
+      "rows": 358,
+      "sha256": "66ec202336d7b2ce84acf81df8e7360112d9f4e5329a64cc345ebf40b6d31ad2",
+      "seq_tokens_min": 67183,
+      "seq_tokens_mean": 67716.5,
+      "seq_tokens_max": 68702,
+      "completion_tokens_min": 34158,
+      "completion_tokens_mean": 34521.1,
+      "completion_tokens_max": 35201
+    }
+  }
+}

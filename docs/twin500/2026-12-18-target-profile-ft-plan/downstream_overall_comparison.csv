@@ -1,0 +1,16 @@
+model,run_name,study,n_outcomes,status_counts,mean_sd_ratio,mean_r
+Base,qwen35-9b-t0-nothink,hiring_algorithms,40,"{""strict"": 100}",0.7984585895251584,0.08475392112768161
+Base,qwen35-9b-t0-nothink,preference_redistribution,6,"{""strict"": 100}",1.0081924812581569,0.306476114478378
+Base,qwen35-9b-t0-nothink,privacy,1,"{""strict"": 100}",1.1449802655615027,0.3961326359731671
+Base,qwen35-9b-t0-nothink,targeting_fairness,1,"{""strict"": 100}",1.8955550201341633,0.3689613309235327
+Base,qwen35-9b-t0-nothink,OVERALL_48,48,,0.8547507032135613,0.12487723955987984
+FT-64-disjoint,qwen35-9b-ft64-answer-only-t0-nothink,hiring_algorithms,40,"{""repaired"": 1, ""strict"": 99}",0.36834044426208357,0.0983155970320196
+FT-64-disjoint,qwen35-9b-ft64-answer-only-t0-nothink,preference_redistribution,6,"{""strict"": 100}",0.7621809375883516,0.3126534429860945
+FT-64-disjoint,qwen35-9b-ft64-answer-only-t0-nothink,privacy,1,"{""strict"": 100}",1.375694102375614,0.49570198289825523
+FT-64-disjoint,qwen35-9b-ft64-answer-only-t0-nothink,targeting_fairness,1,"{""strict"": 90, ""truncated"": 10}",0.6452705631577149,0.272377769010246
+FT-64-disjoint,qwen35-9b-ft64-answer-only-t0-nothink,OVERALL_48,48,,0.4443264179488912,0.13701300606470526
+FT-64-target,qwen35-9b-ft64-target-answer-only-t0-nothink,hiring_algorithms,40,"{""strict"": 100}",0.703045177849196,0.12099160854999828
+FT-64-target,qwen35-9b-ft64-target-answer-only-t0-nothink,preference_redistribution,6,"{""strict"": 100}",0.9416933377654847,0.41449730468903084
+FT-64-target,qwen35-9b-ft64-target-answer-only-t0-nothink,privacy,1,"{""strict"": 100}",1.2122346605929022,0.6091224467535709
+FT-64-target,qwen35-9b-ft64-target-answer-only-t0-nothink,targeting_fairness,1,"{""error"": 4, ""strict"": 96}",0.9395810236483068,0.22616463578083137
+FT-64-target,qwen35-9b-ft64-target-answer-only-t0-nothink,OVERALL_48,48,,0.748412142183374,0.17004031776392747
